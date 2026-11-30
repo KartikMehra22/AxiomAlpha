@@ -1,0 +1,602 @@
+{
+  "status": "exploratory_development_only",
+  "input_sha256": "e9278f00793c8b6d59f2ef6fd813af97d02ec601bfe8a835b111c6b65c1b24c6",
+  "protocol": "INDUSTRY_BASELINE_PROTOCOL_2026-12-03.md",
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1"
+  },
+  "folds": [
+    {
+      "year": 2000,
+      "train_n": 2449,
+      "evaluation_n": 232,
+      "training_last_label_date": "1999-12-31",
+      "evaluation_first_origin": "2000-01-03",
+      "evaluation_last_label_date": "2000-12-29",
+      "threshold_daily_log_rms": 0.008956174258817515,
+      "positive_days": 151,
+      "prevalence": 0.6508620689655172,
+      "metrics": {
+        "training_prevalence": {
+          "average_precision": 0.6508620689655172,
+          "roc_auc": 0.5,
+          "brier": 0.4304436078577142,
+          "log_loss": 1.1251998978559896
+        },
+        "logistic_vol20": {
+          "average_precision": 0.870055721573861,
+          "roc_auc": 0.7972365301283624,
+          "brier": 0.2581981691785409,
+          "log_loss": 0.725197007221194
+        },
+        "logistic_multiscale": {
+          "average_precision": 0.6419540268030269,
+          "roc_auc": 0.5173738860273076,
+          "brier": 0.3537606643245628,
+          "log_loss": 0.9759329574225591
+        }
+      }
+    },
+    {
+      "year": 2001,
+      "train_n": 2701,
+      "evaluation_n": 228,
+      "training_last_label_date": "2000-12-29",
+      "evaluation_first_origin": "2001-01-02",
+      "evaluation_last_label_date": "2001-12-31",
+      "threshold_daily_log_rms": 0.009415899509199006,
+      "positive_days": 119,
+      "prevalence": 0.5219298245614035,
+      "metrics": {
+        "training_prevalence": {
+          "average_precision": 0.5219298245614035,
+          "roc_auc": 0.5,
+          "brier": 0.35320557586944284,
+          "log_loss": 0.9468409482369547
+        },
+        "logistic_vol20": {
+          "average_precision": 0.7214572974718887,
+          "roc_auc": 0.5714285714285715,
+          "brier": 0.25445589591082485,
+          "log_loss": 0.7162290761462543
+        },
+        "logistic_multiscale": {
+          "average_precision": 0.7279836154679524,
+          "roc_auc": 0.6284018194433736,
+          "brier": 0.23825828175084054,
+          "log_loss": 0.6563757176286105
+        }
+      }
+    },
+    {
+      "year": 2002,
+      "train_n": 2949,
+      "evaluation_n": 232,
+      "training_last_label_date": "2001-12-31",
+      "evaluation_first_origin": "2002-01-02",
+      "evaluation_last_label_date": "2002-12-31",
+      "threshold_daily_log_rms": 0.00974504345931909,
+      "positive_days": 178,
+      "prevalence": 0.7672413793103449,
+      "metrics": {
+        "training_prevalence": {
+          "average_precision": 0.7672413793103449,
+          "roc_auc": 0.5,
+          "brier": 0.5002678920189624,
+          "log_loss": 1.286525555986946
+        },
+        "logistic_vol20": {
+          "average_precision": 0.9414369879583028,
+          "roc_auc": 0.8061797752808989,
+          "brier": 0.22714637392034562,
+          "log_loss": 0.6344757849599975
+        },
+        "logistic_multiscale": {
+          "average_precision": 0.9822490492582412,
+          "roc_auc": 0.9410112359550562,
+          "brier": 0.17065272663097747,
+          "log_loss": 0.48847398943141096
+        }
+      }
+    },
+    {
+      "year": 2003,
+      "train_n": 3201,
+      "evaluation_n": 232,
+      "training_last_label_date": "2002-12-31",
+      "evaluation_first_origin": "2003-01-02",
+      "evaluation_last_label_date": "2003-12-31",
+      "threshold_daily_log_rms": 0.01017613434594605,
+      "positive_days": 67,
+      "prevalence": 0.28879310344827586,
+      "metrics": {
+        "training_prevalence": {
+          "average_precision": 0.28879310344827586,
+          "roc_auc": 0.5,
+          "brier": 0.21328696164330918,
+          "log_loss": 0.623530492389601
+        },
+        "logistic_vol20": {
+          "average_precision": 0.6872701599346915,
+          "roc_auc": 0.9163274536408864,
+          "brier": 0.14352877379884083,
+          "log_loss": 0.44114463202173854
+        },
+        "logistic_multiscale": {
+          "average_precision": 0.908296778663296,
+          "roc_auc": 0.9681592039800995,
+          "brier": 0.09178260427919537,
+          "log_loss": 0.3145612887383636
+        }
+      }
+    },
+    {
+      "year": 2004,
+      "train_n": 3453,
+      "evaluation_n": 232,
+      "training_last_label_date": "2003-12-31",
+      "evaluation_first_origin": "2004-01-02",
+      "evaluation_last_label_date": "2004-12-31",
+      "threshold_daily_log_rms": 0.01027208545113757,
+      "positive_days": 0,
+      "prevalence": 0.0,
+      "metrics": {
+        "training_prevalence": {
+          "average_precision": null,
+          "roc_auc": null,
+          "brier": 0.04004634993817519,
+          "log_loss": 0.22328836342075495
+        },
+        "logistic_vol20": {
+          "average_precision": null,
+          "roc_auc": null,
+          "brier": 0.02001684339580049,
+          "log_loss": 0.14267275690345155
+        },
+        "logistic_multiscale": {
+          "average_precision": null,
+          "roc_auc": null,
+          "brier": 0.024736016624583558,
+          "log_loss": 0.13575095444174623
+        }
+      }
+    },
+    {
+      "year": 2005,
+      "train_n": 3705,
+      "evaluation_n": 232,
+      "training_last_label_date": "2004-12-31",
+      "evaluation_first_origin": "2005-01-03",
+      "evaluation_last_label_date": "2005-12-30",
+      "threshold_daily_log_rms": 0.01014214768086793,
+      "positive_days": 26,
+      "prevalence": 0.11206896551724138,
+      "metrics": {
+        "training_prevalence": {
+          "average_precision": 0.11206896551724138,
+          "roc_auc": 0.5,
+          "brier": 0.10724137931034486,
+          "log_loss": 0.3785041262673009
+        },
+        "logistic_vol20": {
+          "average_precision": 0.09133984139410564,
+          "roc_auc": 0.4070201643017177,
+          "brier": 0.11265713353024187,
+          "log_loss": 0.39451933381869214
+        },
+        "logistic_multiscale": {
+          "average_precision": 0.19614891975104873,
+          "roc_auc": 0.7068707991038088,
+          "brier": 0.09833863131024993,
+          "log_loss": 0.33487075179197145
+        }
+      }
+    },
+    {
+      "year": 2006,
+      "train_n": 3957,
+      "evaluation_n": 231,
+      "training_last_label_date": "2005-12-30",
+      "evaluation_first_origin": "2006-01-03",
+      "evaluation_last_label_date": "2006-12-29",
+      "threshold_daily_log_rms": 0.010095244833459575,
+      "positive_days": 45,
+      "prevalence": 0.19480519480519481,
+      "metrics": {
+        "training_prevalence": {
+          "average_precision": 0.19480519480519481,
+          "roc_auc": 0.5,
+          "brier": 0.15688471525164033,
+          "log_loss": 0.49320588786504055
+        },
+        "logistic_vol20": {
+          "average_precision": 0.48907403024057944,
+          "roc_auc": 0.8351254480286738,
+          "brier": 0.1312624831797481,
+          "log_loss": 0.40769362162248945
+        },
+        "logistic_multiscale": {
+          "average_precision": 0.42217994609149345,
+          "roc_auc": 0.7741935483870968,
+          "brier": 0.13699169720881352,
+          "log_loss": 0.4302022060571749
+        }
+      }
+    },
+    {
+      "year": 2007,
+      "train_n": 4208,
+      "evaluation_n": 231,
+      "training_last_label_date": "2006-12-29",
+      "evaluation_first_origin": "2007-01-03",
+      "evaluation_last_label_date": "2007-12-31",
+      "threshold_daily_log_rms": 0.010080361799071803,
+      "positive_days": 105,
+      "prevalence": 0.45454545454545453,
+      "metrics": {
+        "training_prevalence": {
+          "average_precision": 0.45454545454545453,
+          "roc_auc": 0.5,
+          "brier": 0.3126788890911458,
+          "log_loss": 0.8531261798978971
+        },
+        "logistic_vol20": {
+          "average_precision": 0.7143091085504145,
+          "roc_auc": 0.7080120937263794,
+          "brier": 0.25243208553999524,
+          "log_loss": 0.740461124819924
+        },
+        "logistic_multiscale": {
+          "average_precision": 0.7790224744080213,
+          "roc_auc": 0.7309145880574451,
+          "brier": 0.22569029690334322,
+          "log_loss": 0.7413909035972164
+        }
+      }
+    },
+    {
+      "year": 2008,
+      "train_n": 4459,
+      "evaluation_n": 233,
+      "training_last_label_date": "2007-12-31",
+      "evaluation_first_origin": "2008-01-02",
+      "evaluation_last_label_date": "2008-12-31",
+      "threshold_daily_log_rms": 0.010191249511873278,
+      "positive_days": 208,
+      "prevalence": 0.8927038626609443,
+      "metrics": {
+        "training_prevalence": {
+          "average_precision": 0.8927038626609443,
+          "roc_auc": 0.5,
+          "brier": 0.5755601797687031,
+          "log_loss": 1.4604997178866432
+        },
+        "logistic_vol20": {
+          "average_precision": 0.9397905291912124,
+          "roc_auc": 0.6440384615384616,
+          "brier": 0.20420507151910006,
+          "log_loss": 0.574655304313585
+        },
+        "logistic_multiscale": {
+          "average_precision": 0.9742027699678453,
+          "roc_auc": 0.8040384615384615,
+          "brier": 0.14090210364785957,
+          "log_loss": 0.40895773295933374
+        }
+      }
+    },
+    {
+      "year": 2009,
+      "train_n": 4712,
+      "evaluation_n": 232,
+      "training_last_label_date": "2008-12-31",
+      "evaluation_first_origin": "2009-01-02",
+      "evaluation_last_label_date": "2009-12-31",
+      "threshold_daily_log_rms": 0.010860139694360938,
+      "positive_days": 205,
+      "prevalence": 0.8836206896551724,
+      "metrics": {
+        "training_prevalence": {
+          "average_precision": 0.8836206896551724,
+          "roc_auc": 0.5,
+          "brier": 0.5699983330573422,
+          "log_loss": 1.44755805827077
+        },
+        "logistic_vol20": {
+          "average_precision": 0.9627527410331873,
+          "roc_auc": 0.7324299909665763,
+          "brier": 0.13863581642855294,
+          "log_loss": 0.38715889938160025
+        },
+        "logistic_multiscale": {
+          "average_precision": 0.9704635702630487,
+          "roc_auc": 0.7808491418247515,
+          "brier": 0.16113351489457475,
+          "log_loss": 0.4454220674674971
+        }
+      }
+    },
+    {
+      "year": 2010,
+      "train_n": 4964,
+      "evaluation_n": 232,
+      "training_last_label_date": "2009-12-31",
+      "evaluation_first_origin": "2010-01-04",
+      "evaluation_last_label_date": "2010-12-31",
+      "threshold_daily_log_rms": 0.011654575185134929,
+      "positive_days": 124,
+      "prevalence": 0.5344827586206896,
+      "metrics": {
+        "training_prevalence": {
+          "average_precision": 0.5344827586206896,
+          "roc_auc": 0.5,
+          "brier": 0.36066270411571955,
+          "log_loss": 0.964009770015116
+        },
+        "logistic_vol20": {
+          "average_precision": 0.8191550369265802,
+          "roc_auc": 0.724910394265233,
+          "brier": 0.22165469705948085,
+          "log_loss": 0.6726869195783213
+        },
+        "logistic_multiscale": {
+          "average_precision": 0.8644671043882143,
+          "roc_auc": 0.7986857825567502,
+          "brier": 0.18345644081737938,
+          "log_loss": 0.5729514625685682
+        }
+      }
+    },
+    {
+      "year": 2011,
+      "train_n": 5216,
+      "evaluation_n": 232,
+      "training_last_label_date": "2010-12-31",
+      "evaluation_first_origin": "2011-01-03",
+      "evaluation_last_label_date": "2011-12-30",
+      "threshold_daily_log_rms": 0.01205264441451545,
+      "positive_days": 105,
+      "prevalence": 0.4525862068965517,
+      "metrics": {
+        "training_prevalence": {
+          "average_precision": 0.4525862068965517,
+          "roc_auc": 0.5,
+          "brier": 0.3115710957160503,
+          "log_loss": 0.8506217983900737
+        },
+        "logistic_vol20": {
+          "average_precision": 0.956504012870216,
+          "roc_auc": 0.9552305961754781,
+          "brier": 0.0728401277396966,
+          "log_loss": 0.24951706743661092
+        },
+        "logistic_multiscale": {
+          "average_precision": 0.9442962574592962,
+          "roc_auc": 0.9283839520059992,
+          "brier": 0.07438226141328079,
+          "log_loss": 0.26739741243004234
+        }
+      }
+    },
+    {
+      "year": 2012,
+      "train_n": 5468,
+      "evaluation_n": 230,
+      "training_last_label_date": "2011-12-30",
+      "evaluation_first_origin": "2012-01-03",
+      "evaluation_last_label_date": "2012-12-31",
+      "threshold_daily_log_rms": 0.012265624663706587,
+      "positive_days": 14,
+      "prevalence": 0.06086956521739131,
+      "metrics": {
+        "training_prevalence": {
+          "average_precision": 0.06086956521739131,
+          "roc_auc": 0.5,
+          "brier": 0.07654210006843438,
+          "log_loss": 0.307590305544375
+        },
+        "logistic_vol20": {
+          "average_precision": 0.06523428982195051,
+          "roc_auc": 0.5383597883597884,
+          "brier": 0.0741866240891089,
+          "log_loss": 0.2798421166724171
+        },
+        "logistic_multiscale": {
+          "average_precision": 0.18654061684461687,
+          "roc_auc": 0.7847222222222222,
+          "brier": 0.06716757089611991,
+          "log_loss": 0.25074736633264005
+        }
+      }
+    },
+    {
+      "year": 2013,
+      "train_n": 5718,
+      "evaluation_n": 232,
+      "training_last_label_date": "2012-12-31",
+      "evaluation_first_origin": "2013-01-02",
+      "evaluation_last_label_date": "2013-12-31",
+      "threshold_daily_log_rms": 0.012133644185208847,
+      "positive_days": 0,
+      "prevalence": 0.0,
+      "metrics": {
+        "training_prevalence": {
+          "average_precision": null,
+          "roc_auc": null,
+          "brier": 0.040027986705458526,
+          "log_loss": 0.22323099829953066
+        },
+        "logistic_vol20": {
+          "average_precision": null,
+          "roc_auc": null,
+          "brier": 0.011379103147203721,
+          "log_loss": 0.09724087499376076
+        },
+        "logistic_multiscale": {
+          "average_precision": null,
+          "roc_auc": null,
+          "brier": 0.008203269009076362,
+          "log_loss": 0.07111644846699254
+        }
+      }
+    },
+    {
+      "year": 2014,
+      "train_n": 5970,
+      "evaluation_n": 232,
+      "training_last_label_date": "2013-12-31",
+      "evaluation_first_origin": "2014-01-02",
+      "evaluation_last_label_date": "2014-12-31",
+      "threshold_daily_log_rms": 0.011952141218295135,
+      "positive_days": 4,
+      "prevalence": 0.017241379310344827,
+      "metrics": {
+        "training_prevalence": {
+          "average_precision": 0.017241379310344827,
+          "roc_auc": 0.5,
+          "brier": 0.05034482758620692,
+          "log_loss": 0.24704517823006988
+        },
+        "logistic_vol20": {
+          "average_precision": 0.014664321791508129,
+          "roc_auc": 0.29385964912280704,
+          "brier": 0.02805656013457935,
+          "log_loss": 0.14531218723155195
+        },
+        "logistic_multiscale": {
+          "average_precision": 0.02805037643812603,
+          "roc_auc": 0.638157894736842,
+          "brier": 0.023344094514662496,
+          "log_loss": 0.11658527279732413
+        }
+      }
+    },
+    {
+      "year": 2015,
+      "train_n": 6222,
+      "evaluation_n": 232,
+      "training_last_label_date": "2014-12-31",
+      "evaluation_first_origin": "2015-01-02",
+      "evaluation_last_label_date": "2015-12-31",
+      "threshold_daily_log_rms": 0.011734966950296055,
+      "positive_days": 42,
+      "prevalence": 0.1810344827586207,
+      "metrics": {
+        "training_prevalence": {
+          "average_precision": 0.1810344827586207,
+          "roc_auc": 0.5,
+          "brier": 0.14862435672040855,
+          "log_loss": 0.47412209143656825
+        },
+        "logistic_vol20": {
+          "average_precision": 0.6177425571384108,
+          "roc_auc": 0.743734335839599,
+          "brier": 0.1071973248787225,
+          "log_loss": 0.36988954047109324
+        },
+        "logistic_multiscale": {
+          "average_precision": 0.5739524721079015,
+          "roc_auc": 0.7419799498746867,
+          "brier": 0.11920954851479382,
+          "log_loss": 0.40200430063632003
+        }
+      }
+    },
+    {
+      "year": 2016,
+      "train_n": 6474,
+      "evaluation_n": 232,
+      "training_last_label_date": "2015-12-31",
+      "evaluation_first_origin": "2016-01-04",
+      "evaluation_last_label_date": "2016-12-30",
+      "threshold_daily_log_rms": 0.011694777816357887,
+      "positive_days": 48,
+      "prevalence": 0.20689655172413793,
+      "metrics": {
+        "training_prevalence": {
+          "average_precision": 0.20689655172413793,
+          "roc_auc": 0.5,
+          "brier": 0.16413750588123452,
+          "log_loss": 0.509961745777523
+        },
+        "logistic_vol20": {
+          "average_precision": 0.4198404281691783,
+          "roc_auc": 0.639266304347826,
+          "brier": 0.15737931359453491,
+          "log_loss": 0.5132076390288225
+        },
+        "logistic_multiscale": {
+          "average_precision": 0.6475631349288429,
+          "roc_auc": 0.6315670289855072,
+          "brier": 0.11806419269157918,
+          "log_loss": 0.45036857772118066
+        }
+      }
+    },
+    {
+      "year": 2017,
+      "train_n": 6726,
+      "evaluation_n": 231,
+      "training_last_label_date": "2016-12-30",
+      "evaluation_first_origin": "2017-01-03",
+      "evaluation_last_label_date": "2017-12-29",
+      "threshold_daily_log_rms": 0.011750041656556088,
+      "positive_days": 0,
+      "prevalence": 0.0,
+      "metrics": {
+        "training_prevalence": {
+          "average_precision": null,
+          "roc_auc": null,
+          "brier": 0.03998810674205634,
+          "log_loss": 0.22310638281079517
+        },
+        "logistic_vol20": {
+          "average_precision": null,
+          "roc_auc": null,
+          "brier": 0.0011798727383361043,
+          "log_loss": 0.03322300971650279
+        },
+        "logistic_multiscale": {
+          "average_precision": null,
+          "roc_auc": null,
+          "brier": 0.000627710618346474,
+          "log_loss": 0.0231085354707414
+        }
+      }
+    },
+    {
+      "year": 2018,
+      "train_n": 6977,
+      "evaluation_n": 231,
+      "training_last_label_date": "2017-12-29",
+      "evaluation_first_origin": "2018-01-02",
+      "evaluation_last_label_date": "2018-12-31",
+      "threshold_daily_log_rms": 0.011562556728010693,
+      "positive_days": 79,
+      "prevalence": 0.341991341991342,
+      "metrics": {
+        "training_prevalence": {
+          "average_precision": 0.341991341991342,
+          "roc_auc": 0.5,
+          "brier": 0.2451703909748996,
+          "log_loss": 0.6971679381283921
+        },
+        "logistic_vol20": {
+          "average_precision": 0.37094895564092467,
+          "roc_auc": 0.5350599600266489,
+          "brier": 0.27908405854940943,
+          "log_loss": 0.8928459667776353
+        },
+        "logistic_multiscale": {
+          "average_precision": 0.32669466830956273,
+          "roc_auc": 0.4810126582278481,
+          "brier": 0.29448333139176736,
+          "log_loss": 1.0144910750763048
+        }
+      }
+    }
+  ]
+}
