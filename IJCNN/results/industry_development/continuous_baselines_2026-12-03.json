@@ -1,0 +1,488 @@
+{
+  "status": "exploratory_development_only",
+  "input_sha256": "e9278f00793c8b6d59f2ef6fd813af97d02ec601bfe8a835b111c6b65c1b24c6",
+  "protocol": "CONTINUOUS_VOLATILITY_PROTOCOL_2026-12-03.md",
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1"
+  },
+  "folds": [
+    {
+      "year": 2000,
+      "train_n": 2449,
+      "evaluation_n": 232,
+      "last_training_label": "1999-12-31",
+      "first_evaluation_origin": "2000-01-03",
+      "last_evaluation_label": "2000-12-29",
+      "metrics": {
+        "persistence_20": {
+          "mae": 0.0026174843900454623,
+          "rmse": 0.0032251392704703407,
+          "log_mae": 0.28161986286715573
+        },
+        "training_mean": {
+          "mae": 0.003545832818898949,
+          "rmse": 0.004454285290029001,
+          "log_mae": 0.39136500533343593
+        },
+        "ridge_multiscale_log": {
+          "mae": 0.002846171569676051,
+          "rmse": 0.0034539843790655717,
+          "log_mae": 0.30561343773479166
+        }
+      }
+    },
+    {
+      "year": 2001,
+      "train_n": 2701,
+      "evaluation_n": 228,
+      "last_training_label": "2000-12-29",
+      "first_evaluation_origin": "2001-01-02",
+      "last_evaluation_label": "2001-12-31",
+      "metrics": {
+        "persistence_20": {
+          "mae": 0.004446659380644985,
+          "rmse": 0.005872384097113648,
+          "log_mae": 0.37399372106656814
+        },
+        "training_mean": {
+          "mae": 0.0039443325095674725,
+          "rmse": 0.00561977834163406,
+          "log_mae": 0.3789291520368709
+        },
+        "ridge_multiscale_log": {
+          "mae": 0.0028361000159426424,
+          "rmse": 0.004474031121833807,
+          "log_mae": 0.24382428565402273
+        }
+      }
+    },
+    {
+      "year": 2002,
+      "train_n": 2949,
+      "evaluation_n": 232,
+      "last_training_label": "2001-12-31",
+      "first_evaluation_origin": "2002-01-02",
+      "last_evaluation_label": "2002-12-31",
+      "metrics": {
+        "persistence_20": {
+          "mae": 0.004085694976247788,
+          "rmse": 0.005472729112630422,
+          "log_mae": 0.2804372020914912
+        },
+        "training_mean": {
+          "mae": 0.006166356421218219,
+          "rmse": 0.00800389084687573,
+          "log_mae": 0.5303730017632429
+        },
+        "ridge_multiscale_log": {
+          "mae": 0.0030291926590838656,
+          "rmse": 0.004419123438256254,
+          "log_mae": 0.2246084344670903
+        }
+      }
+    },
+    {
+      "year": 2003,
+      "train_n": 3201,
+      "evaluation_n": 232,
+      "last_training_label": "2002-12-31",
+      "first_evaluation_origin": "2003-01-02",
+      "last_evaluation_label": "2003-12-31",
+      "metrics": {
+        "persistence_20": {
+          "mae": 0.001698417455386536,
+          "rmse": 0.0022661521639376287,
+          "log_mae": 0.17212706439310918
+        },
+        "training_mean": {
+          "mae": 0.0020538990278054486,
+          "rmse": 0.0027888076103851247,
+          "log_mae": 0.21947377576987154
+        },
+        "ridge_multiscale_log": {
+          "mae": 0.001272434069799934,
+          "rmse": 0.001731864826906371,
+          "log_mae": 0.13446870167264832
+        }
+      }
+    },
+    {
+      "year": 2004,
+      "train_n": 3453,
+      "evaluation_n": 232,
+      "last_training_label": "2003-12-31",
+      "first_evaluation_origin": "2004-01-02",
+      "last_evaluation_label": "2004-12-31",
+      "metrics": {
+        "persistence_20": {
+          "mae": 0.0015597627401725688,
+          "rmse": 0.001849205153498807,
+          "log_mae": 0.21011085961672146
+        },
+        "training_mean": {
+          "mae": 0.001204664178052364,
+          "rmse": 0.0014233904754439293,
+          "log_mae": 0.1602077520156925
+        },
+        "ridge_multiscale_log": {
+          "mae": 0.0011030980138165575,
+          "rmse": 0.0014323148602831644,
+          "log_mae": 0.14671584510316282
+        }
+      }
+    },
+    {
+      "year": 2005,
+      "train_n": 3705,
+      "evaluation_n": 232,
+      "last_training_label": "2004-12-31",
+      "first_evaluation_origin": "2005-01-03",
+      "last_evaluation_label": "2005-12-30",
+      "metrics": {
+        "persistence_20": {
+          "mae": 0.0019214349552441525,
+          "rmse": 0.0024621103825189106,
+          "log_mae": 0.258730146694827
+        },
+        "training_mean": {
+          "mae": 0.0018003636732882664,
+          "rmse": 0.0019817863329341487,
+          "log_mae": 0.2442414632349459
+        },
+        "ridge_multiscale_log": {
+          "mae": 0.0013808769726979058,
+          "rmse": 0.001787932974141073,
+          "log_mae": 0.18911142626501445
+        }
+      }
+    },
+    {
+      "year": 2006,
+      "train_n": 3957,
+      "evaluation_n": 231,
+      "last_training_label": "2005-12-30",
+      "first_evaluation_origin": "2006-01-03",
+      "last_evaluation_label": "2006-12-29",
+      "metrics": {
+        "persistence_20": {
+          "mae": 0.001410482020252417,
+          "rmse": 0.00198719138161657,
+          "log_mae": 0.19015084214211192
+        },
+        "training_mean": {
+          "mae": 0.00225462735127263,
+          "rmse": 0.002377962220289554,
+          "log_mae": 0.30218620109727956
+        },
+        "ridge_multiscale_log": {
+          "mae": 0.001533824657692311,
+          "rmse": 0.001999050836319966,
+          "log_mae": 0.20273235833165668
+        }
+      }
+    },
+    {
+      "year": 2007,
+      "train_n": 4208,
+      "evaluation_n": 231,
+      "last_training_label": "2006-12-29",
+      "first_evaluation_origin": "2007-01-03",
+      "last_evaluation_label": "2007-12-31",
+      "metrics": {
+        "persistence_20": {
+          "mae": 0.002932027794785762,
+          "rmse": 0.003633927956926733,
+          "log_mae": 0.3180237462431594
+        },
+        "training_mean": {
+          "mae": 0.0029894792126915334,
+          "rmse": 0.003670737797604461,
+          "log_mae": 0.31914275829012123
+        },
+        "ridge_multiscale_log": {
+          "mae": 0.0023706488692908554,
+          "rmse": 0.003178996785586054,
+          "log_mae": 0.2583459898656532
+        }
+      }
+    },
+    {
+      "year": 2008,
+      "train_n": 4459,
+      "evaluation_n": 233,
+      "last_training_label": "2007-12-31",
+      "first_evaluation_origin": "2008-01-02",
+      "last_evaluation_label": "2008-12-31",
+      "metrics": {
+        "persistence_20": {
+          "mae": 0.006212156632764023,
+          "rmse": 0.009487367091479432,
+          "log_mae": 0.2964225318419729
+        },
+        "training_mean": {
+          "mae": 0.014375890383309739,
+          "rmse": 0.02069555919862976,
+          "log_mae": 0.8334900823678463
+        },
+        "ridge_multiscale_log": {
+          "mae": 0.007081092896454576,
+          "rmse": 0.011305491227595327,
+          "log_mae": 0.32383640886092774
+        }
+      }
+    },
+    {
+      "year": 2009,
+      "train_n": 4712,
+      "evaluation_n": 232,
+      "last_training_label": "2008-12-31",
+      "first_evaluation_origin": "2009-01-02",
+      "last_evaluation_label": "2009-12-31",
+      "metrics": {
+        "persistence_20": {
+          "mae": 0.003350050408595243,
+          "rmse": 0.004073624698135923,
+          "log_mae": 0.18987459882677063
+        },
+        "training_mean": {
+          "mae": 0.009290182950746347,
+          "rmse": 0.011502223375007838,
+          "log_mae": 0.6521473527633447
+        },
+        "ridge_multiscale_log": {
+          "mae": 0.0033784509887534826,
+          "rmse": 0.004237861131819644,
+          "log_mae": 0.20746943538843696
+        }
+      }
+    },
+    {
+      "year": 2010,
+      "train_n": 4964,
+      "evaluation_n": 232,
+      "last_training_label": "2009-12-31",
+      "first_evaluation_origin": "2010-01-04",
+      "last_evaluation_label": "2010-12-31",
+      "metrics": {
+        "persistence_20": {
+          "mae": 0.003822653764156375,
+          "rmse": 0.005035234555026769,
+          "log_mae": 0.3206652657344092
+        },
+        "training_mean": {
+          "mae": 0.004150763659274883,
+          "rmse": 0.005507291025402699,
+          "log_mae": 0.3518264747118174
+        },
+        "ridge_multiscale_log": {
+          "mae": 0.003091862801088221,
+          "rmse": 0.004455198819254899,
+          "log_mae": 0.25731914346555823
+        }
+      }
+    },
+    {
+      "year": 2011,
+      "train_n": 5216,
+      "evaluation_n": 232,
+      "last_training_label": "2010-12-31",
+      "first_evaluation_origin": "2011-01-03",
+      "last_evaluation_label": "2011-12-30",
+      "metrics": {
+        "persistence_20": {
+          "mae": 0.004402633937133151,
+          "rmse": 0.007031491919966885,
+          "log_mae": 0.30949378125275556
+        },
+        "training_mean": {
+          "mae": 0.0065642381364423505,
+          "rmse": 0.009250913405405044,
+          "log_mae": 0.4663585434274068
+        },
+        "ridge_multiscale_log": {
+          "mae": 0.003849770179903043,
+          "rmse": 0.00671027588334927,
+          "log_mae": 0.2686390909756162
+        }
+      }
+    },
+    {
+      "year": 2012,
+      "train_n": 5468,
+      "evaluation_n": 230,
+      "last_training_label": "2011-12-30",
+      "first_evaluation_origin": "2012-01-03",
+      "last_evaluation_label": "2012-12-31",
+      "metrics": {
+        "persistence_20": {
+          "mae": 0.002158162571032775,
+          "rmse": 0.002718933239958949,
+          "log_mae": 0.2482352313316086
+        },
+        "training_mean": {
+          "mae": 0.0018516315694390713,
+          "rmse": 0.002201296274991647,
+          "log_mae": 0.21365927380011254
+        },
+        "ridge_multiscale_log": {
+          "mae": 0.002010051019197983,
+          "rmse": 0.0024911307632002415,
+          "log_mae": 0.23164123761337388
+        }
+      }
+    },
+    {
+      "year": 2013,
+      "train_n": 5718,
+      "evaluation_n": 232,
+      "last_training_label": "2012-12-31",
+      "first_evaluation_origin": "2013-01-02",
+      "last_evaluation_label": "2013-12-31",
+      "metrics": {
+        "persistence_20": {
+          "mae": 0.0024444448738761004,
+          "rmse": 0.002830081508992408,
+          "log_mae": 0.31856206672090986
+        },
+        "training_mean": {
+          "mae": 0.0024346446644880676,
+          "rmse": 0.0027161864303356324,
+          "log_mae": 0.30342651039296037
+        },
+        "ridge_multiscale_log": {
+          "mae": 0.001835178252355534,
+          "rmse": 0.0022167189284324263,
+          "log_mae": 0.24039452587883217
+        }
+      }
+    },
+    {
+      "year": 2014,
+      "train_n": 5970,
+      "evaluation_n": 232,
+      "last_training_label": "2013-12-31",
+      "first_evaluation_origin": "2014-01-02",
+      "last_evaluation_label": "2014-12-31",
+      "metrics": {
+        "persistence_20": {
+          "mae": 0.0029415666176143994,
+          "rmse": 0.003580123108016304,
+          "log_mae": 0.4105442909546865
+        },
+        "training_mean": {
+          "mae": 0.0029165466239448093,
+          "rmse": 0.003275649418005041,
+          "log_mae": 0.38596960608738584
+        },
+        "ridge_multiscale_log": {
+          "mae": 0.0021978620714763492,
+          "rmse": 0.0026600921253994185,
+          "log_mae": 0.30725085235879407
+        }
+      }
+    },
+    {
+      "year": 2015,
+      "train_n": 6222,
+      "evaluation_n": 232,
+      "last_training_label": "2014-12-31",
+      "first_evaluation_origin": "2015-01-02",
+      "last_evaluation_label": "2015-12-31",
+      "metrics": {
+        "persistence_20": {
+          "mae": 0.002658919982109171,
+          "rmse": 0.0037504819216229762,
+          "log_mae": 0.2694822217121106
+        },
+        "training_mean": {
+          "mae": 0.002682520194488146,
+          "rmse": 0.003453169399339365,
+          "log_mae": 0.28833289013951924
+        },
+        "ridge_multiscale_log": {
+          "mae": 0.0021661715244011086,
+          "rmse": 0.003328688429780559,
+          "log_mae": 0.23133993163874833
+        }
+      }
+    },
+    {
+      "year": 2016,
+      "train_n": 6474,
+      "evaluation_n": 232,
+      "last_training_label": "2015-12-31",
+      "first_evaluation_origin": "2016-01-04",
+      "last_evaluation_label": "2016-12-30",
+      "metrics": {
+        "persistence_20": {
+          "mae": 0.0035623137682706998,
+          "rmse": 0.004448257386953142,
+          "log_mae": 0.4161240028306727
+        },
+        "training_mean": {
+          "mae": 0.003040640626678188,
+          "rmse": 0.003463798521885511,
+          "log_mae": 0.3544879749478631
+        },
+        "ridge_multiscale_log": {
+          "mae": 0.002481302145897358,
+          "rmse": 0.003101192784068198,
+          "log_mae": 0.2988929687410415
+        }
+      }
+    },
+    {
+      "year": 2017,
+      "train_n": 6726,
+      "evaluation_n": 231,
+      "last_training_label": "2016-12-30",
+      "first_evaluation_origin": "2017-01-03",
+      "last_evaluation_label": "2017-12-29",
+      "metrics": {
+        "persistence_20": {
+          "mae": 0.0010899311667818422,
+          "rmse": 0.0013717272910823413,
+          "log_mae": 0.23719545155879265
+        },
+        "training_mean": {
+          "mae": 0.0045795954623268804,
+          "rmse": 0.00468800437854501,
+          "log_mae": 0.6892741675025937
+        },
+        "ridge_multiscale_log": {
+          "mae": 0.001064726160685648,
+          "rmse": 0.0013479190771622318,
+          "log_mae": 0.21964770721932078
+        }
+      }
+    },
+    {
+      "year": 2018,
+      "train_n": 6977,
+      "evaluation_n": 231,
+      "last_training_label": "2017-12-29",
+      "first_evaluation_origin": "2018-01-02",
+      "last_evaluation_label": "2018-12-31",
+      "metrics": {
+        "persistence_20": {
+          "mae": 0.0033692316569243932,
+          "rmse": 0.004582088692476173,
+          "log_mae": 0.39037207701827087
+        },
+        "training_mean": {
+          "mae": 0.003554725157258728,
+          "rmse": 0.003881077402606574,
+          "log_mae": 0.4137749411675794
+        },
+        "ridge_multiscale_log": {
+          "mae": 0.0034383515278980322,
+          "rmse": 0.004376259306513452,
+          "log_mae": 0.40553934801067265
+        }
+      }
+    }
+  ]
+}
