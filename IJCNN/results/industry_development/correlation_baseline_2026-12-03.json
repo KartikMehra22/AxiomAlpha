@@ -1,0 +1,488 @@
+{
+  "status": "exploratory_development_only",
+  "input_sha256": "e9278f00793c8b6d59f2ef6fd813af97d02ec601bfe8a835b111c6b65c1b24c6",
+  "protocol": "CORRELATION_BASELINE_PROTOCOL_2026-12-03.md",
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1"
+  },
+  "folds": [
+    {
+      "year": 2000,
+      "train_n": 2449,
+      "evaluation_n": 232,
+      "last_training_label": "1999-12-31",
+      "first_evaluation_origin": "2000-01-03",
+      "last_evaluation_label": "2000-12-29",
+      "metrics": {
+        "base": {
+          "mae": 0.002846171569676051,
+          "rmse": 0.0034539843790655717,
+          "log_mae": 0.30561343773479166
+        },
+        "with_correlation": {
+          "mae": 0.002693732339188734,
+          "rmse": 0.003257029308187006,
+          "log_mae": 0.28492974164438784
+        }
+      },
+      "correlation_minus_base": {
+        "mae": -0.00015243923048731704,
+        "rmse": -0.00019695507087856556,
+        "log_mae": -0.020683696090403825
+      }
+    },
+    {
+      "year": 2001,
+      "train_n": 2701,
+      "evaluation_n": 228,
+      "last_training_label": "2000-12-29",
+      "first_evaluation_origin": "2001-01-02",
+      "last_evaluation_label": "2001-12-31",
+      "metrics": {
+        "base": {
+          "mae": 0.0028361000159426424,
+          "rmse": 0.004474031121833807,
+          "log_mae": 0.24382428565402273
+        },
+        "with_correlation": {
+          "mae": 0.0028640915887569434,
+          "rmse": 0.004332128133987113,
+          "log_mae": 0.24587183167459384
+        }
+      },
+      "correlation_minus_base": {
+        "mae": 2.799157281430098e-05,
+        "rmse": -0.0001419029878466935,
+        "log_mae": 0.0020475460205711116
+      }
+    },
+    {
+      "year": 2002,
+      "train_n": 2949,
+      "evaluation_n": 232,
+      "last_training_label": "2001-12-31",
+      "first_evaluation_origin": "2002-01-02",
+      "last_evaluation_label": "2002-12-31",
+      "metrics": {
+        "base": {
+          "mae": 0.0030291926590838656,
+          "rmse": 0.004419123438256254,
+          "log_mae": 0.2246084344670903
+        },
+        "with_correlation": {
+          "mae": 0.0030381321332839635,
+          "rmse": 0.004455128340975797,
+          "log_mae": 0.222929885612318
+        }
+      },
+      "correlation_minus_base": {
+        "mae": 8.939474200097934e-06,
+        "rmse": 3.6004902719543284e-05,
+        "log_mae": -0.0016785488547723104
+      }
+    },
+    {
+      "year": 2003,
+      "train_n": 3201,
+      "evaluation_n": 232,
+      "last_training_label": "2002-12-31",
+      "first_evaluation_origin": "2003-01-02",
+      "last_evaluation_label": "2003-12-31",
+      "metrics": {
+        "base": {
+          "mae": 0.001272434069799934,
+          "rmse": 0.001731864826906371,
+          "log_mae": 0.13446870167264832
+        },
+        "with_correlation": {
+          "mae": 0.00137684173773342,
+          "rmse": 0.0018670340349458158,
+          "log_mae": 0.14692985661430583
+        }
+      },
+      "correlation_minus_base": {
+        "mae": 0.00010440766793348602,
+        "rmse": 0.00013516920803944492,
+        "log_mae": 0.012461154941657504
+      }
+    },
+    {
+      "year": 2004,
+      "train_n": 3453,
+      "evaluation_n": 232,
+      "last_training_label": "2003-12-31",
+      "first_evaluation_origin": "2004-01-02",
+      "last_evaluation_label": "2004-12-31",
+      "metrics": {
+        "base": {
+          "mae": 0.0011030980138165575,
+          "rmse": 0.0014323148602831644,
+          "log_mae": 0.14671584510316282
+        },
+        "with_correlation": {
+          "mae": 0.0011195257093256018,
+          "rmse": 0.001429239295990827,
+          "log_mae": 0.15062744831603997
+        }
+      },
+      "correlation_minus_base": {
+        "mae": 1.6427695509044302e-05,
+        "rmse": -3.0755642923374193e-06,
+        "log_mae": 0.003911603212877146
+      }
+    },
+    {
+      "year": 2005,
+      "train_n": 3705,
+      "evaluation_n": 232,
+      "last_training_label": "2004-12-31",
+      "first_evaluation_origin": "2005-01-03",
+      "last_evaluation_label": "2005-12-30",
+      "metrics": {
+        "base": {
+          "mae": 0.0013808769726979058,
+          "rmse": 0.001787932974141073,
+          "log_mae": 0.18911142626501445
+        },
+        "with_correlation": {
+          "mae": 0.0013335490692956396,
+          "rmse": 0.0017842832746933993,
+          "log_mae": 0.18422989413484098
+        }
+      },
+      "correlation_minus_base": {
+        "mae": -4.732790340226619e-05,
+        "rmse": -3.649699447673708e-06,
+        "log_mae": -0.004881532130173477
+      }
+    },
+    {
+      "year": 2006,
+      "train_n": 3957,
+      "evaluation_n": 231,
+      "last_training_label": "2005-12-30",
+      "first_evaluation_origin": "2006-01-03",
+      "last_evaluation_label": "2006-12-29",
+      "metrics": {
+        "base": {
+          "mae": 0.001533824657692311,
+          "rmse": 0.001999050836319966,
+          "log_mae": 0.20273235833165668
+        },
+        "with_correlation": {
+          "mae": 0.0014979511535841373,
+          "rmse": 0.0019630323620929806,
+          "log_mae": 0.19830563708263158
+        }
+      },
+      "correlation_minus_base": {
+        "mae": -3.5873504108173675e-05,
+        "rmse": -3.6018474226985446e-05,
+        "log_mae": -0.004426721249025101
+      }
+    },
+    {
+      "year": 2007,
+      "train_n": 4208,
+      "evaluation_n": 231,
+      "last_training_label": "2006-12-29",
+      "first_evaluation_origin": "2007-01-03",
+      "last_evaluation_label": "2007-12-31",
+      "metrics": {
+        "base": {
+          "mae": 0.0023706488692908554,
+          "rmse": 0.003178996785586054,
+          "log_mae": 0.2583459898656532
+        },
+        "with_correlation": {
+          "mae": 0.002597033334716949,
+          "rmse": 0.003468853362985994,
+          "log_mae": 0.28494057307422277
+        }
+      },
+      "correlation_minus_base": {
+        "mae": 0.00022638446542609355,
+        "rmse": 0.00028985657739994015,
+        "log_mae": 0.026594583208569555
+      }
+    },
+    {
+      "year": 2008,
+      "train_n": 4459,
+      "evaluation_n": 233,
+      "last_training_label": "2007-12-31",
+      "first_evaluation_origin": "2008-01-02",
+      "last_evaluation_label": "2008-12-31",
+      "metrics": {
+        "base": {
+          "mae": 0.007081092896454576,
+          "rmse": 0.011305491227595327,
+          "log_mae": 0.32383640886092774
+        },
+        "with_correlation": {
+          "mae": 0.007099886026379894,
+          "rmse": 0.011343905173188406,
+          "log_mae": 0.32448064236118085
+        }
+      },
+      "correlation_minus_base": {
+        "mae": 1.8793129925317488e-05,
+        "rmse": 3.841394559307883e-05,
+        "log_mae": 0.0006442335002531108
+      }
+    },
+    {
+      "year": 2009,
+      "train_n": 4712,
+      "evaluation_n": 232,
+      "last_training_label": "2008-12-31",
+      "first_evaluation_origin": "2009-01-02",
+      "last_evaluation_label": "2009-12-31",
+      "metrics": {
+        "base": {
+          "mae": 0.0033784509887534826,
+          "rmse": 0.004237861131819644,
+          "log_mae": 0.20746943538843696
+        },
+        "with_correlation": {
+          "mae": 0.00344892271893764,
+          "rmse": 0.0043455535783910185,
+          "log_mae": 0.2123498875103829
+        }
+      },
+      "correlation_minus_base": {
+        "mae": 7.04717301841574e-05,
+        "rmse": 0.00010769244657137488,
+        "log_mae": 0.004880452121945933
+      }
+    },
+    {
+      "year": 2010,
+      "train_n": 4964,
+      "evaluation_n": 232,
+      "last_training_label": "2009-12-31",
+      "first_evaluation_origin": "2010-01-04",
+      "last_evaluation_label": "2010-12-31",
+      "metrics": {
+        "base": {
+          "mae": 0.003091862801088221,
+          "rmse": 0.004455198819254899,
+          "log_mae": 0.25731914346555823
+        },
+        "with_correlation": {
+          "mae": 0.003070884191005242,
+          "rmse": 0.004562422366238225,
+          "log_mae": 0.2571060937005714
+        }
+      },
+      "correlation_minus_base": {
+        "mae": -2.0978610082978983e-05,
+        "rmse": 0.00010722354698332586,
+        "log_mae": -0.00021304976498681683
+      }
+    },
+    {
+      "year": 2011,
+      "train_n": 5216,
+      "evaluation_n": 232,
+      "last_training_label": "2010-12-31",
+      "first_evaluation_origin": "2011-01-03",
+      "last_evaluation_label": "2011-12-30",
+      "metrics": {
+        "base": {
+          "mae": 0.003849770179903043,
+          "rmse": 0.00671027588334927,
+          "log_mae": 0.2686390909756162
+        },
+        "with_correlation": {
+          "mae": 0.004003644156900171,
+          "rmse": 0.00685915569885633,
+          "log_mae": 0.2839957181018291
+        }
+      },
+      "correlation_minus_base": {
+        "mae": 0.00015387397699712741,
+        "rmse": 0.00014887981550705965,
+        "log_mae": 0.015356627126212885
+      }
+    },
+    {
+      "year": 2012,
+      "train_n": 5468,
+      "evaluation_n": 230,
+      "last_training_label": "2011-12-30",
+      "first_evaluation_origin": "2012-01-03",
+      "last_evaluation_label": "2012-12-31",
+      "metrics": {
+        "base": {
+          "mae": 0.002010051019197983,
+          "rmse": 0.0024911307632002415,
+          "log_mae": 0.23164123761337388
+        },
+        "with_correlation": {
+          "mae": 0.0019907957749244463,
+          "rmse": 0.002443758581588762,
+          "log_mae": 0.23031523086608738
+        }
+      },
+      "correlation_minus_base": {
+        "mae": -1.9255244273536868e-05,
+        "rmse": -4.7372181611479713e-05,
+        "log_mae": -0.0013260067472865011
+      }
+    },
+    {
+      "year": 2013,
+      "train_n": 5718,
+      "evaluation_n": 232,
+      "last_training_label": "2012-12-31",
+      "first_evaluation_origin": "2013-01-02",
+      "last_evaluation_label": "2013-12-31",
+      "metrics": {
+        "base": {
+          "mae": 0.001835178252355534,
+          "rmse": 0.0022167189284324263,
+          "log_mae": 0.24039452587883217
+        },
+        "with_correlation": {
+          "mae": 0.0017976672243277731,
+          "rmse": 0.002192408075269406,
+          "log_mae": 0.23656521695283778
+        }
+      },
+      "correlation_minus_base": {
+        "mae": -3.751102802776094e-05,
+        "rmse": -2.431085316302031e-05,
+        "log_mae": -0.0038293089259943958
+      }
+    },
+    {
+      "year": 2014,
+      "train_n": 5970,
+      "evaluation_n": 232,
+      "last_training_label": "2013-12-31",
+      "first_evaluation_origin": "2014-01-02",
+      "last_evaluation_label": "2014-12-31",
+      "metrics": {
+        "base": {
+          "mae": 0.0021978620714763492,
+          "rmse": 0.0026600921253994185,
+          "log_mae": 0.30725085235879407
+        },
+        "with_correlation": {
+          "mae": 0.00216929548457181,
+          "rmse": 0.002650965290097473,
+          "log_mae": 0.304731704247081
+        }
+      },
+      "correlation_minus_base": {
+        "mae": -2.8566586904539126e-05,
+        "rmse": -9.126835301945593e-06,
+        "log_mae": -0.0025191481117130543
+      }
+    },
+    {
+      "year": 2015,
+      "train_n": 6222,
+      "evaluation_n": 232,
+      "last_training_label": "2014-12-31",
+      "first_evaluation_origin": "2015-01-02",
+      "last_evaluation_label": "2015-12-31",
+      "metrics": {
+        "base": {
+          "mae": 0.0021661715244011086,
+          "rmse": 0.003328688429780559,
+          "log_mae": 0.23133993163874833
+        },
+        "with_correlation": {
+          "mae": 0.002146582002564286,
+          "rmse": 0.0033280229954634863,
+          "log_mae": 0.22994940824511464
+        }
+      },
+      "correlation_minus_base": {
+        "mae": -1.958952183682243e-05,
+        "rmse": -6.654343170727113e-07,
+        "log_mae": -0.0013905233936336858
+      }
+    },
+    {
+      "year": 2016,
+      "train_n": 6474,
+      "evaluation_n": 232,
+      "last_training_label": "2015-12-31",
+      "first_evaluation_origin": "2016-01-04",
+      "last_evaluation_label": "2016-12-30",
+      "metrics": {
+        "base": {
+          "mae": 0.002481302145897358,
+          "rmse": 0.003101192784068198,
+          "log_mae": 0.2988929687410415
+        },
+        "with_correlation": {
+          "mae": 0.0024694077848789325,
+          "rmse": 0.0030853046506599873,
+          "log_mae": 0.2975690246027222
+        }
+      },
+      "correlation_minus_base": {
+        "mae": -1.1894361018425365e-05,
+        "rmse": -1.588813340821062e-05,
+        "log_mae": -0.0013239441383192663
+      }
+    },
+    {
+      "year": 2017,
+      "train_n": 6726,
+      "evaluation_n": 231,
+      "last_training_label": "2016-12-30",
+      "first_evaluation_origin": "2017-01-03",
+      "last_evaluation_label": "2017-12-29",
+      "metrics": {
+        "base": {
+          "mae": 0.001064726160685648,
+          "rmse": 0.0013479190771622318,
+          "log_mae": 0.21964770721932078
+        },
+        "with_correlation": {
+          "mae": 0.0010839444991429276,
+          "rmse": 0.0013717095555682384,
+          "log_mae": 0.2225427467144517
+        }
+      },
+      "correlation_minus_base": {
+        "mae": 1.9218338457279664e-05,
+        "rmse": 2.379047840600653e-05,
+        "log_mae": 0.0028950394951309244
+      }
+    },
+    {
+      "year": 2018,
+      "train_n": 6977,
+      "evaluation_n": 231,
+      "last_training_label": "2017-12-29",
+      "first_evaluation_origin": "2018-01-02",
+      "last_evaluation_label": "2018-12-31",
+      "metrics": {
+        "base": {
+          "mae": 0.0034383515278980322,
+          "rmse": 0.004376259306513452,
+          "log_mae": 0.40553934801067265
+        },
+        "with_correlation": {
+          "mae": 0.0034097488180477027,
+          "rmse": 0.004326612062049846,
+          "log_mae": 0.4022825427049692
+        }
+      },
+      "correlation_minus_base": {
+        "mae": -2.8602709850329526e-05,
+        "rmse": -4.964724446360636e-05,
+        "log_mae": -0.0032568053057034363
+      }
+    }
+  ]
+}
