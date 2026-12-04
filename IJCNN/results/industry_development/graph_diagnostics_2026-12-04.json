@@ -1,0 +1,43 @@
+{
+  "status": "posthoc_exploratory_model_diagnostic",
+  "input_sha256": "e9278f00793c8b6d59f2ef6fd813af97d02ec601bfe8a835b111c6b65c1b24c6",
+  "results_sha256": "b6a574cd24dda1a016b31231548fe409e4d445e07ae2f975bf8f0ce620130125",
+  "interpretation": "Pooling weights characterize this fixed linear aggregation, not all graph architectures.",
+  "folds": [
+    {
+      "year": 2000,
+      "n": 232,
+      "mean_pooling_weight_l1": 0.056150197982788086,
+      "max_pooling_weight_l1": 0.08857247233390808,
+      "mean_graph_relabel_frobenius": 2.1492271423339844
+    },
+    {
+      "year": 2004,
+      "n": 232,
+      "mean_pooling_weight_l1": 0.08028032630681992,
+      "max_pooling_weight_l1": 0.10323260724544525,
+      "mean_graph_relabel_frobenius": 2.1321237087249756
+    },
+    {
+      "year": 2008,
+      "n": 233,
+      "mean_pooling_weight_l1": 0.07106611877679825,
+      "max_pooling_weight_l1": 0.09833782911300659,
+      "mean_graph_relabel_frobenius": 2.2881686687469482
+    },
+    {
+      "year": 2012,
+      "n": 230,
+      "mean_pooling_weight_l1": 0.08520113676786423,
+      "max_pooling_weight_l1": 0.10723023116588593,
+      "mean_graph_relabel_frobenius": 2.1285548210144043
+    },
+    {
+      "year": 2016,
+      "n": 232,
+      "mean_pooling_weight_l1": 0.06882535666227341,
+      "max_pooling_weight_l1": 0.10572615265846252,
+      "mean_graph_relabel_frobenius": 2.2912909984588623
+    }
+  ]
+}
