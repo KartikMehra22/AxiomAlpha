@@ -6,6 +6,10 @@ These documents record working assumptions and exploratory results. Read a proto
 | --- | --- | --- |
 | Original stock pilot | [Pilot audit](PILOT_AUDIT.md) | [Walk-forward audit](WALK_FORWARD_AUDIT.md) |
 | Data provenance | [Existing data note](DATA_PROVENANCE_2026-12-03.md) · [Industry dataset audit](INDUSTRY_DEVELOPMENT_AUDIT_2026-12-03.md) | Included in audit notes |
+| Data-first decision | [Research data requirements and candidates](DATA_FIRST_RESEARCH_GATE_2026-12-04.md) | Candidate access and research-use terms remain to be verified |
+| Quantiacs actual development screen | [Membership audit and decision](QUANTIACS_DEVELOPMENT_AUDIT_2026-12-04.md) | Nasdaq-100 membership gate failed for tested request |
+| Quantiacs account and next decision | [Access and audit plan](QUANTIACS_ACCESS_DECISION_2026-12-04.md) | Account access observed; stock sample not yet audited |
+| Stock-data source comparison | [Source review and development screen](STOCK_DATA_SOURCE_REVIEW_2026-12-04.md) | [Machine-readable screen](../results/data_audits/finsaber_development_screen_v2_2026-12-04.json) |
 | Industry stress classification | [Baseline protocol](INDUSTRY_BASELINE_PROTOCOL_2026-12-03.md) | [Development results](INDUSTRY_BASELINE_RESULTS_2026-12-03.md) |
 | Continuous volatility | [Baseline protocol](CONTINUOUS_VOLATILITY_PROTOCOL_2026-12-03.md) | [Development results](CONTINUOUS_VOLATILITY_RESULTS_2026-12-03.md) |
 | Average correlation | [Comparison protocol](CORRELATION_BASELINE_PROTOCOL_2026-12-03.md) | [Development results](CORRELATION_BASELINE_RESULTS_2026-12-03.md) |

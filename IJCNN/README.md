@@ -4,6 +4,8 @@ This directory contains a standalone research study on **when financial-network 
 
 **Status:** exploratory development. The study has baseline experiments and data audits, but no independently validated graph-neural result, completed paper or established novelty claim. Research decisions may change as evidence develops.
 
+**Current priority:** the [data-first research gate](protocol/DATA_FIRST_RESEARCH_GATE_2026-12-04.md). See the [stock-data source review and initial screen](protocol/STOCK_DATA_SOURCE_REVIEW_2026-12-04.md). The [Quantiacs development audit](protocol/QUANTIACS_DEVELOPMENT_AUDIT_2026-12-04.md) identified a historical membership discrepancy. Establish suitable data and evaluation before further paper-model experiments. The wider product is background context, not automatically paper evidence.
+
 ## Navigate the workspace
 
 ```text

@@ -1,0 +1,53 @@
+{
+  "status": "structural_screen_only_not_validated",
+  "source_sha256": "f67e3972dceefbbdf6c17b84b30957a7b83518401955fff8ae0bc4ae206fa83f",
+  "development_start": "2000-01-01",
+  "development_end": "2018-12-31",
+  "first_observed_date": "2000-01-03",
+  "last_observed_date": "2018-12-31",
+  "unique_symbol_labels": 967,
+  "year_row_counts": {
+    "2000": 175806,
+    "2001": 174363,
+    "2002": 179466,
+    "2003": 181632,
+    "2004": 186854,
+    "2005": 190093,
+    "2006": 190678,
+    "2007": 191012,
+    "2008": 193671,
+    "2009": 193530,
+    "2010": 195504,
+    "2011": 197518,
+    "2012": 199389,
+    "2013": 203127,
+    "2014": 204872,
+    "2015": 205159,
+    "2016": 203550,
+    "2017": 198627,
+    "2018": 193887
+  },
+  "checks": {
+    "rows": 3658738,
+    "missing_symbol": 0,
+    "missing_volume": 0,
+    "negative_volume": 0,
+    "zero_volume": 78489,
+    "open_missing_or_nonfinite": 0,
+    "open_nonpositive": 0,
+    "high_missing_or_nonfinite": 0,
+    "high_nonpositive": 0,
+    "low_missing_or_nonfinite": 0,
+    "low_nonpositive": 0,
+    "close_missing_or_nonfinite": 0,
+    "close_nonpositive": 0,
+    "adjusted_close_missing_or_nonfinite": 0,
+    "adjusted_close_nonpositive": 0,
+    "duplicate_key_hash_flags": 0
+  },
+  "limitations": [
+    "Ticker labels are not stable security identifiers.",
+    "No constituent membership, delisting settlement, provider rights, adjustments or point-in-time vintages are verified.",
+    "Rows outside the development interval are excluded before analysis."
+  ]
+}
