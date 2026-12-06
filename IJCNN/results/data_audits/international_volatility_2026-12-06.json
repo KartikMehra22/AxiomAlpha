@@ -1,0 +1,2767 @@
+{
+  "audit_kind": "read_only_data_admission",
+  "source_url": "https://github.com/star061704/SigGsphar-Data",
+  "source_revision": "25d2fc9c50c303372ccb5c35a1c48ad04b74a214",
+  "source_commit_date": "2026-03-18T18:25:39+08:00",
+  "auditor_sha256": "8d47370c7e3273b22f37705b9432ffbe3c66779d46ac10b71c143299d9d00cc8",
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3"
+  },
+  "inventory": [
+    {
+      "path": "bv_rescaled_train70.csv",
+      "git_blob": "180eae45579e9be6e4b5f6437f746037ebaac7f0",
+      "bytes": 1877038,
+      "sha256": "33e62aefdbf141dd52dfd832f812b6a1ab4e3e15aad0c420dbff573aad701643",
+      "url": "https://github.com/star061704/SigGsphar-Data/blob/25d2fc9c50c303372ccb5c35a1c48ad04b74a214/bv_rescaled_train70.csv"
+    },
+    {
+      "path": "medrv_rescaled_train70.csv",
+      "git_blob": "335290cda823965703ebea809114e61b125e38c5",
+      "bytes": 1877763,
+      "sha256": "72cd98aee2852221dc93b3fba69822e83e700d5cc663637ecb5cdc82851384ed",
+      "url": "https://github.com/star061704/SigGsphar-Data/blob/25d2fc9c50c303372ccb5c35a1c48ad04b74a214/medrv_rescaled_train70.csv"
+    },
+    {
+      "path": "rk_parzen_rescaled_train70.csv",
+      "git_blob": "feda9ef75c02fb9868528770034752b39da767e0",
+      "bytes": 1882150,
+      "sha256": "9fd180260f389f14bc5b50e1fb9fc50e11e3857c12386f83251c495b14a05e91",
+      "url": "https://github.com/star061704/SigGsphar-Data/blob/25d2fc9c50c303372ccb5c35a1c48ad04b74a214/rk_parzen_rescaled_train70.csv"
+    },
+    {
+      "path": "rsv_rescaled_train70.csv",
+      "git_blob": "f0d4ee56a4a77b3077840ccd1b02a2ea93e0c8f2",
+      "bytes": 1882421,
+      "sha256": "04a2c0b6f46d16de5970af4dfa3bb1de380b66e544b2a240172596e3af81d01f",
+      "url": "https://github.com/star061704/SigGsphar-Data/blob/25d2fc9c50c303372ccb5c35a1c48ad04b74a214/rsv_rescaled_train70.csv"
+    },
+    {
+      "path": "rv1.pkl",
+      "git_blob": "1f8cbb413720f0953536816df1e089e459614886",
+      "bytes": 13987141,
+      "sha256": "d8de6acc825cefcbcbc0e8cf828aa4f7790f22049f3f040a977e20f2f41366a2",
+      "url": "https://github.com/star061704/SigGsphar-Data/blob/25d2fc9c50c303372ccb5c35a1c48ad04b74a214/rv1.pkl"
+    },
+    {
+      "path": "rv5_rescaled_train70.csv",
+      "git_blob": "ef8d629c0ba58ae1a9567970469d1291e5c7b783",
+      "bytes": 1878682,
+      "sha256": "0086e519ea79d52e8aaa0b7f455907aaa041b12ec27b7f41021f5447b4e9fc2f",
+      "url": "https://github.com/star061704/SigGsphar-Data/blob/25d2fc9c50c303372ccb5c35a1c48ad04b74a214/rv5_rescaled_train70.csv"
+    }
+  ],
+  "panels": {
+    "bv_rescaled_train70.csv": {
+      "rows": 3395,
+      "markets": 29,
+      "market_order": [
+        ".AEX",
+        ".AORD",
+        ".BFX",
+        ".BSESN",
+        ".BVSP",
+        ".DJI",
+        ".FCHI",
+        ".FTMIB",
+        ".FTSE",
+        ".GDAXI",
+        ".GSPTSE",
+        ".HSI",
+        ".IBEX",
+        ".IXIC",
+        ".KS11",
+        ".KSE",
+        ".MXX",
+        ".N225",
+        ".NSEI",
+        ".OMXC20",
+        ".OMXHPI",
+        ".OMXSPI",
+        ".OSEAX",
+        ".RUT",
+        ".SMSI",
+        ".SPX",
+        ".SSEC",
+        ".SSMI",
+        ".STOXX50E"
+      ],
+      "numeric_cells": 98455,
+      "missing_cells": 4253,
+      "missing_fraction": 0.04319739982733228,
+      "infinite_cells": 0,
+      "zero_cells": 22,
+      "negative_cells": 0,
+      "complete_finite_rows": 2142,
+      "all_missing_rows": 0,
+      "duplicate_value_rows": 0,
+      "adjacent_exact_repeat_pairs": 162,
+      "utc_first": "2009-06-01T23:00:00+00:00",
+      "utc_last": "2022-05-17T23:00:00+00:00",
+      "utc_weekend_rows": 405,
+      "utc_hour_counts": {
+        "0": 1412,
+        "23": 1983
+      },
+      "london_first": "2009-06-02T00:00:00+01:00",
+      "london_last": "2022-05-18T00:00:00+01:00",
+      "london_all_midnight": true,
+      "london_weekend_rows": 14,
+      "london_weekend_observed_markets": [
+        {
+          "source_timestamp": "2009-10-16T23:00:00+00:00",
+          "london_date": "2009-10-17",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2010-02-06T00:00:00+00:00",
+          "london_date": "2010-02-06",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2012-01-07T00:00:00+00:00",
+          "london_date": "2012-01-07",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2012-03-03T00:00:00+00:00",
+          "london_date": "2012-03-03",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2012-04-27T23:00:00+00:00",
+          "london_date": "2012-04-28",
+          "markets": [
+            ".BSESN"
+          ]
+        },
+        {
+          "source_timestamp": "2012-09-07T23:00:00+00:00",
+          "london_date": "2012-09-08",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2013-05-10T23:00:00+00:00",
+          "london_date": "2013-05-11",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2013-11-03T00:00:00+00:00",
+          "london_date": "2013-11-03",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2014-03-22T00:00:00+00:00",
+          "london_date": "2014-03-22",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2015-02-28T00:00:00+00:00",
+          "london_date": "2015-02-28",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2016-10-29T23:00:00+00:00",
+          "london_date": "2016-10-30",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2019-10-26T23:00:00+00:00",
+          "london_date": "2019-10-27",
+          "markets": [
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2020-02-01T00:00:00+00:00",
+          "london_date": "2020-02-01",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2020-11-14T00:00:00+00:00",
+          "london_date": "2020-11-14",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        }
+      ],
+      "train70_last_utc": "2018-06-25T23:00:00+00:00",
+      "post70_first_utc": "2018-06-26T23:00:00+00:00",
+      "splits": {
+        "first70": {
+          "rows": 2376,
+          "missing_cells": 2848,
+          "zero_cells": 0,
+          "complete_finite_rows": 1543
+        },
+        "last30": {
+          "rows": 1019,
+          "missing_cells": 1405,
+          "zero_cells": 22,
+          "complete_finite_rows": 599
+        }
+      },
+      "per_market": {
+        ".AEX": {
+          "missing_cells": 79,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 9,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2332,
+          "post70_strict_22_row_input_and_positive_target_count": 701
+        },
+        ".AORD": {
+          "missing_cells": 117,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 9,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1792,
+          "post70_strict_22_row_input_and_positive_target_count": 563
+        },
+        ".BFX": {
+          "missing_cells": 79,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 6,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2295,
+          "post70_strict_22_row_input_and_positive_target_count": 676
+        },
+        ".BSESN": {
+          "missing_cells": 180,
+          "infinite_cells": 0,
+          "zero_cells": 9,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 7,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 947,
+          "post70_strict_22_row_input_and_positive_target_count": 225
+        },
+        ".BVSP": {
+          "missing_cells": 207,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 1,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 746,
+          "post70_strict_22_row_input_and_positive_target_count": 227
+        },
+        ".DJI": {
+          "missing_cells": 146,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 5,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 875,
+          "post70_strict_22_row_input_and_positive_target_count": 242
+        },
+        ".FCHI": {
+          "missing_cells": 76,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2322,
+          "post70_strict_22_row_input_and_positive_target_count": 703
+        },
+        ".FTMIB": {
+          "missing_cells": 110,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2048,
+          "post70_strict_22_row_input_and_positive_target_count": 597
+        },
+        ".FTSE": {
+          "missing_cells": 121,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 10,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1710,
+          "post70_strict_22_row_input_and_positive_target_count": 516
+        },
+        ".GDAXI": {
+          "missing_cells": 112,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1983,
+          "post70_strict_22_row_input_and_positive_target_count": 549
+        },
+        ".GSPTSE": {
+          "missing_cells": 152,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 5,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 764,
+          "post70_strict_22_row_input_and_positive_target_count": 189
+        },
+        ".HSI": {
+          "missing_cells": 210,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 5,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 960,
+          "post70_strict_22_row_input_and_positive_target_count": 286
+        },
+        ".IBEX": {
+          "missing_cells": 86,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 2,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2253,
+          "post70_strict_22_row_input_and_positive_target_count": 655
+        },
+        ".IXIC": {
+          "missing_cells": 139,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 6,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 902,
+          "post70_strict_22_row_input_and_positive_target_count": 268
+        },
+        ".KS11": {
+          "missing_cells": 197,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 12,
+          "longest_missing_row_run": 6,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1114,
+          "post70_strict_22_row_input_and_positive_target_count": 324
+        },
+        ".KSE": {
+          "missing_cells": 191,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 6,
+          "longest_missing_row_run": 6,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1173,
+          "post70_strict_22_row_input_and_positive_target_count": 327
+        },
+        ".MXX": {
+          "missing_cells": 143,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1321,
+          "post70_strict_22_row_input_and_positive_target_count": 362
+        },
+        ".N225": {
+          "missing_cells": 238,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 9,
+          "longest_missing_row_run": 6,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 789,
+          "post70_strict_22_row_input_and_positive_target_count": 221
+        },
+        ".NSEI": {
+          "missing_cells": 181,
+          "infinite_cells": 0,
+          "zero_cells": 12,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 4,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 874,
+          "post70_strict_22_row_input_and_positive_target_count": 152
+        },
+        ".OMXC20": {
+          "missing_cells": 182,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 1,
+          "longest_missing_row_run": 14,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1803,
+          "post70_strict_22_row_input_and_positive_target_count": 521
+        },
+        ".OMXHPI": {
+          "missing_cells": 145,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 10,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1606,
+          "post70_strict_22_row_input_and_positive_target_count": 445
+        },
+        ".OMXSPI": {
+          "missing_cells": 142,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 4,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1712,
+          "post70_strict_22_row_input_and_positive_target_count": 492
+        },
+        ".OSEAX": {
+          "missing_cells": 163,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 9,
+          "longest_missing_row_run": 14,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1913,
+          "post70_strict_22_row_input_and_positive_target_count": 554
+        },
+        ".RUT": {
+          "missing_cells": 142,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 7,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 3,
+          "strict_22_row_input_and_positive_target_count": 864,
+          "post70_strict_22_row_input_and_positive_target_count": 245
+        },
+        ".SMSI": {
+          "missing_cells": 89,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2201,
+          "post70_strict_22_row_input_and_positive_target_count": 604
+        },
+        ".SPX": {
+          "missing_cells": 142,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 4,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 891,
+          "post70_strict_22_row_input_and_positive_target_count": 251
+        },
+        ".SSEC": {
+          "missing_cells": 249,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 5,
+          "longest_missing_row_run": 7,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1250,
+          "post70_strict_22_row_input_and_positive_target_count": 342
+        },
+        ".SSMI": {
+          "missing_cells": 143,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 8,
+          "longest_missing_row_run": 4,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1750,
+          "post70_strict_22_row_input_and_positive_target_count": 509
+        },
+        ".STOXX50E": {
+          "missing_cells": 92,
+          "infinite_cells": 0,
+          "zero_cells": 1,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 13,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2254,
+          "post70_strict_22_row_input_and_positive_target_count": 618
+        }
+      },
+      "strict_22_row_all_market_input_and_target_count": 0,
+      "post70_strict_22_row_all_market_input_and_target_count": 0,
+      "window_warning": "Union-calendar row diagnostic, not an approved forecasting clock; no filling or date correction"
+    },
+    "medrv_rescaled_train70.csv": {
+      "rows": 3395,
+      "markets": 29,
+      "market_order": [
+        ".AEX",
+        ".AORD",
+        ".BFX",
+        ".BSESN",
+        ".BVSP",
+        ".DJI",
+        ".FCHI",
+        ".FTMIB",
+        ".FTSE",
+        ".GDAXI",
+        ".GSPTSE",
+        ".HSI",
+        ".IBEX",
+        ".IXIC",
+        ".KS11",
+        ".KSE",
+        ".MXX",
+        ".N225",
+        ".NSEI",
+        ".OMXC20",
+        ".OMXHPI",
+        ".OMXSPI",
+        ".OSEAX",
+        ".RUT",
+        ".SMSI",
+        ".SPX",
+        ".SSEC",
+        ".SSMI",
+        ".STOXX50E"
+      ],
+      "numeric_cells": 98455,
+      "missing_cells": 4253,
+      "missing_fraction": 0.04319739982733228,
+      "infinite_cells": 0,
+      "zero_cells": 76,
+      "negative_cells": 0,
+      "complete_finite_rows": 2142,
+      "all_missing_rows": 0,
+      "duplicate_value_rows": 0,
+      "adjacent_exact_repeat_pairs": 242,
+      "utc_first": "2009-06-01T23:00:00+00:00",
+      "utc_last": "2022-05-17T23:00:00+00:00",
+      "utc_weekend_rows": 405,
+      "utc_hour_counts": {
+        "0": 1412,
+        "23": 1983
+      },
+      "london_first": "2009-06-02T00:00:00+01:00",
+      "london_last": "2022-05-18T00:00:00+01:00",
+      "london_all_midnight": true,
+      "london_weekend_rows": 14,
+      "london_weekend_observed_markets": [
+        {
+          "source_timestamp": "2009-10-16T23:00:00+00:00",
+          "london_date": "2009-10-17",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2010-02-06T00:00:00+00:00",
+          "london_date": "2010-02-06",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2012-01-07T00:00:00+00:00",
+          "london_date": "2012-01-07",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2012-03-03T00:00:00+00:00",
+          "london_date": "2012-03-03",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2012-04-27T23:00:00+00:00",
+          "london_date": "2012-04-28",
+          "markets": [
+            ".BSESN"
+          ]
+        },
+        {
+          "source_timestamp": "2012-09-07T23:00:00+00:00",
+          "london_date": "2012-09-08",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2013-05-10T23:00:00+00:00",
+          "london_date": "2013-05-11",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2013-11-03T00:00:00+00:00",
+          "london_date": "2013-11-03",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2014-03-22T00:00:00+00:00",
+          "london_date": "2014-03-22",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2015-02-28T00:00:00+00:00",
+          "london_date": "2015-02-28",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2016-10-29T23:00:00+00:00",
+          "london_date": "2016-10-30",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2019-10-26T23:00:00+00:00",
+          "london_date": "2019-10-27",
+          "markets": [
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2020-02-01T00:00:00+00:00",
+          "london_date": "2020-02-01",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2020-11-14T00:00:00+00:00",
+          "london_date": "2020-11-14",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        }
+      ],
+      "train70_last_utc": "2018-06-25T23:00:00+00:00",
+      "post70_first_utc": "2018-06-26T23:00:00+00:00",
+      "splits": {
+        "first70": {
+          "rows": 2376,
+          "missing_cells": 2848,
+          "zero_cells": 30,
+          "complete_finite_rows": 1543
+        },
+        "last30": {
+          "rows": 1019,
+          "missing_cells": 1405,
+          "zero_cells": 46,
+          "complete_finite_rows": 599
+        }
+      },
+      "per_market": {
+        ".AEX": {
+          "missing_cells": 79,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 15,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 3,
+          "strict_22_row_input_and_positive_target_count": 2332,
+          "post70_strict_22_row_input_and_positive_target_count": 701
+        },
+        ".AORD": {
+          "missing_cells": 117,
+          "infinite_cells": 0,
+          "zero_cells": 2,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 11,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1746,
+          "post70_strict_22_row_input_and_positive_target_count": 563
+        },
+        ".BFX": {
+          "missing_cells": 79,
+          "infinite_cells": 0,
+          "zero_cells": 1,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 17,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2272,
+          "post70_strict_22_row_input_and_positive_target_count": 676
+        },
+        ".BSESN": {
+          "missing_cells": 180,
+          "infinite_cells": 0,
+          "zero_cells": 12,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 14,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 924,
+          "post70_strict_22_row_input_and_positive_target_count": 225
+        },
+        ".BVSP": {
+          "missing_cells": 207,
+          "infinite_cells": 0,
+          "zero_cells": 2,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 9,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 746,
+          "post70_strict_22_row_input_and_positive_target_count": 227
+        },
+        ".DJI": {
+          "missing_cells": 146,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 7,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 875,
+          "post70_strict_22_row_input_and_positive_target_count": 242
+        },
+        ".FCHI": {
+          "missing_cells": 76,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 6,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2322,
+          "post70_strict_22_row_input_and_positive_target_count": 703
+        },
+        ".FTMIB": {
+          "missing_cells": 110,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 7,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2048,
+          "post70_strict_22_row_input_and_positive_target_count": 597
+        },
+        ".FTSE": {
+          "missing_cells": 121,
+          "infinite_cells": 0,
+          "zero_cells": 2,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 6,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1690,
+          "post70_strict_22_row_input_and_positive_target_count": 496
+        },
+        ".GDAXI": {
+          "missing_cells": 112,
+          "infinite_cells": 0,
+          "zero_cells": 1,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1983,
+          "post70_strict_22_row_input_and_positive_target_count": 549
+        },
+        ".GSPTSE": {
+          "missing_cells": 152,
+          "infinite_cells": 0,
+          "zero_cells": 1,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 7,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 763,
+          "post70_strict_22_row_input_and_positive_target_count": 189
+        },
+        ".HSI": {
+          "missing_cells": 210,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 8,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 960,
+          "post70_strict_22_row_input_and_positive_target_count": 286
+        },
+        ".IBEX": {
+          "missing_cells": 86,
+          "infinite_cells": 0,
+          "zero_cells": 1,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 6,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2230,
+          "post70_strict_22_row_input_and_positive_target_count": 655
+        },
+        ".IXIC": {
+          "missing_cells": 139,
+          "infinite_cells": 0,
+          "zero_cells": 1,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 5,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 897,
+          "post70_strict_22_row_input_and_positive_target_count": 268
+        },
+        ".KS11": {
+          "missing_cells": 197,
+          "infinite_cells": 0,
+          "zero_cells": 4,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 8,
+          "longest_missing_row_run": 6,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1092,
+          "post70_strict_22_row_input_and_positive_target_count": 302
+        },
+        ".KSE": {
+          "missing_cells": 191,
+          "infinite_cells": 0,
+          "zero_cells": 6,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 5,
+          "longest_missing_row_run": 6,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1153,
+          "post70_strict_22_row_input_and_positive_target_count": 312
+        },
+        ".MXX": {
+          "missing_cells": 143,
+          "infinite_cells": 0,
+          "zero_cells": 2,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 8,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1316,
+          "post70_strict_22_row_input_and_positive_target_count": 357
+        },
+        ".N225": {
+          "missing_cells": 238,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 5,
+          "longest_missing_row_run": 6,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 789,
+          "post70_strict_22_row_input_and_positive_target_count": 221
+        },
+        ".NSEI": {
+          "missing_cells": 181,
+          "infinite_cells": 0,
+          "zero_cells": 25,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 6,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 853,
+          "post70_strict_22_row_input_and_positive_target_count": 150
+        },
+        ".OMXC20": {
+          "missing_cells": 182,
+          "infinite_cells": 0,
+          "zero_cells": 2,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 10,
+          "longest_missing_row_run": 14,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1793,
+          "post70_strict_22_row_input_and_positive_target_count": 518
+        },
+        ".OMXHPI": {
+          "missing_cells": 145,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 10,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1606,
+          "post70_strict_22_row_input_and_positive_target_count": 445
+        },
+        ".OMXSPI": {
+          "missing_cells": 142,
+          "infinite_cells": 0,
+          "zero_cells": 3,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 16,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 3,
+          "strict_22_row_input_and_positive_target_count": 1712,
+          "post70_strict_22_row_input_and_positive_target_count": 492
+        },
+        ".OSEAX": {
+          "missing_cells": 163,
+          "infinite_cells": 0,
+          "zero_cells": 3,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 8,
+          "longest_missing_row_run": 14,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1912,
+          "post70_strict_22_row_input_and_positive_target_count": 553
+        },
+        ".RUT": {
+          "missing_cells": 142,
+          "infinite_cells": 0,
+          "zero_cells": 1,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 6,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 863,
+          "post70_strict_22_row_input_and_positive_target_count": 245
+        },
+        ".SMSI": {
+          "missing_cells": 89,
+          "infinite_cells": 0,
+          "zero_cells": 3,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 10,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2132,
+          "post70_strict_22_row_input_and_positive_target_count": 604
+        },
+        ".SPX": {
+          "missing_cells": 142,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 6,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 891,
+          "post70_strict_22_row_input_and_positive_target_count": 251
+        },
+        ".SSEC": {
+          "missing_cells": 249,
+          "infinite_cells": 0,
+          "zero_cells": 2,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 6,
+          "longest_missing_row_run": 7,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1247,
+          "post70_strict_22_row_input_and_positive_target_count": 342
+        },
+        ".SSMI": {
+          "missing_cells": 143,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 10,
+          "longest_missing_row_run": 4,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1750,
+          "post70_strict_22_row_input_and_positive_target_count": 509
+        },
+        ".STOXX50E": {
+          "missing_cells": 92,
+          "infinite_cells": 0,
+          "zero_cells": 2,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 7,
+          "longest_missing_row_run": 13,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2246,
+          "post70_strict_22_row_input_and_positive_target_count": 618
+        }
+      },
+      "strict_22_row_all_market_input_and_target_count": 0,
+      "post70_strict_22_row_all_market_input_and_target_count": 0,
+      "window_warning": "Union-calendar row diagnostic, not an approved forecasting clock; no filling or date correction"
+    },
+    "rk_parzen_rescaled_train70.csv": {
+      "rows": 3395,
+      "markets": 29,
+      "market_order": [
+        ".AEX",
+        ".AORD",
+        ".BFX",
+        ".BSESN",
+        ".BVSP",
+        ".DJI",
+        ".FCHI",
+        ".FTMIB",
+        ".FTSE",
+        ".GDAXI",
+        ".GSPTSE",
+        ".HSI",
+        ".IBEX",
+        ".IXIC",
+        ".KS11",
+        ".KSE",
+        ".MXX",
+        ".N225",
+        ".NSEI",
+        ".OMXC20",
+        ".OMXHPI",
+        ".OMXSPI",
+        ".OSEAX",
+        ".RUT",
+        ".SMSI",
+        ".SPX",
+        ".SSEC",
+        ".SSMI",
+        ".STOXX50E"
+      ],
+      "numeric_cells": 98455,
+      "missing_cells": 4253,
+      "missing_fraction": 0.04319739982733228,
+      "infinite_cells": 0,
+      "zero_cells": 22,
+      "negative_cells": 0,
+      "complete_finite_rows": 2142,
+      "all_missing_rows": 0,
+      "duplicate_value_rows": 0,
+      "adjacent_exact_repeat_pairs": 102,
+      "utc_first": "2009-06-01T23:00:00+00:00",
+      "utc_last": "2022-05-17T23:00:00+00:00",
+      "utc_weekend_rows": 405,
+      "utc_hour_counts": {
+        "0": 1412,
+        "23": 1983
+      },
+      "london_first": "2009-06-02T00:00:00+01:00",
+      "london_last": "2022-05-18T00:00:00+01:00",
+      "london_all_midnight": true,
+      "london_weekend_rows": 14,
+      "london_weekend_observed_markets": [
+        {
+          "source_timestamp": "2009-10-16T23:00:00+00:00",
+          "london_date": "2009-10-17",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2010-02-06T00:00:00+00:00",
+          "london_date": "2010-02-06",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2012-01-07T00:00:00+00:00",
+          "london_date": "2012-01-07",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2012-03-03T00:00:00+00:00",
+          "london_date": "2012-03-03",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2012-04-27T23:00:00+00:00",
+          "london_date": "2012-04-28",
+          "markets": [
+            ".BSESN"
+          ]
+        },
+        {
+          "source_timestamp": "2012-09-07T23:00:00+00:00",
+          "london_date": "2012-09-08",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2013-05-10T23:00:00+00:00",
+          "london_date": "2013-05-11",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2013-11-03T00:00:00+00:00",
+          "london_date": "2013-11-03",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2014-03-22T00:00:00+00:00",
+          "london_date": "2014-03-22",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2015-02-28T00:00:00+00:00",
+          "london_date": "2015-02-28",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2016-10-29T23:00:00+00:00",
+          "london_date": "2016-10-30",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2019-10-26T23:00:00+00:00",
+          "london_date": "2019-10-27",
+          "markets": [
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2020-02-01T00:00:00+00:00",
+          "london_date": "2020-02-01",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2020-11-14T00:00:00+00:00",
+          "london_date": "2020-11-14",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        }
+      ],
+      "train70_last_utc": "2018-06-25T23:00:00+00:00",
+      "post70_first_utc": "2018-06-26T23:00:00+00:00",
+      "splits": {
+        "first70": {
+          "rows": 2376,
+          "missing_cells": 2848,
+          "zero_cells": 0,
+          "complete_finite_rows": 1543
+        },
+        "last30": {
+          "rows": 1019,
+          "missing_cells": 1405,
+          "zero_cells": 22,
+          "complete_finite_rows": 599
+        }
+      },
+      "per_market": {
+        ".AEX": {
+          "missing_cells": 79,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 4,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2332,
+          "post70_strict_22_row_input_and_positive_target_count": 701
+        },
+        ".AORD": {
+          "missing_cells": 117,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 5,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1792,
+          "post70_strict_22_row_input_and_positive_target_count": 563
+        },
+        ".BFX": {
+          "missing_cells": 79,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 5,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2295,
+          "post70_strict_22_row_input_and_positive_target_count": 676
+        },
+        ".BSESN": {
+          "missing_cells": 180,
+          "infinite_cells": 0,
+          "zero_cells": 9,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 6,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 947,
+          "post70_strict_22_row_input_and_positive_target_count": 225
+        },
+        ".BVSP": {
+          "missing_cells": 207,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 1,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 746,
+          "post70_strict_22_row_input_and_positive_target_count": 227
+        },
+        ".DJI": {
+          "missing_cells": 146,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 6,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 875,
+          "post70_strict_22_row_input_and_positive_target_count": 242
+        },
+        ".FCHI": {
+          "missing_cells": 76,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 0,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 1,
+          "strict_22_row_input_and_positive_target_count": 2322,
+          "post70_strict_22_row_input_and_positive_target_count": 703
+        },
+        ".FTMIB": {
+          "missing_cells": 110,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 1,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2048,
+          "post70_strict_22_row_input_and_positive_target_count": 597
+        },
+        ".FTSE": {
+          "missing_cells": 121,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 2,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1710,
+          "post70_strict_22_row_input_and_positive_target_count": 516
+        },
+        ".GDAXI": {
+          "missing_cells": 112,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 1,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1983,
+          "post70_strict_22_row_input_and_positive_target_count": 549
+        },
+        ".GSPTSE": {
+          "missing_cells": 152,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 9,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 764,
+          "post70_strict_22_row_input_and_positive_target_count": 189
+        },
+        ".HSI": {
+          "missing_cells": 210,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 960,
+          "post70_strict_22_row_input_and_positive_target_count": 286
+        },
+        ".IBEX": {
+          "missing_cells": 86,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 2,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2253,
+          "post70_strict_22_row_input_and_positive_target_count": 655
+        },
+        ".IXIC": {
+          "missing_cells": 139,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 902,
+          "post70_strict_22_row_input_and_positive_target_count": 268
+        },
+        ".KS11": {
+          "missing_cells": 197,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 4,
+          "longest_missing_row_run": 6,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1114,
+          "post70_strict_22_row_input_and_positive_target_count": 324
+        },
+        ".KSE": {
+          "missing_cells": 191,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 1,
+          "longest_missing_row_run": 6,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1173,
+          "post70_strict_22_row_input_and_positive_target_count": 327
+        },
+        ".MXX": {
+          "missing_cells": 143,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1321,
+          "post70_strict_22_row_input_and_positive_target_count": 362
+        },
+        ".N225": {
+          "missing_cells": 238,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 6,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 789,
+          "post70_strict_22_row_input_and_positive_target_count": 221
+        },
+        ".NSEI": {
+          "missing_cells": 181,
+          "infinite_cells": 0,
+          "zero_cells": 12,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 7,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 874,
+          "post70_strict_22_row_input_and_positive_target_count": 152
+        },
+        ".OMXC20": {
+          "missing_cells": 182,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 0,
+          "longest_missing_row_run": 14,
+          "longest_equal_value_row_run": 1,
+          "strict_22_row_input_and_positive_target_count": 1803,
+          "post70_strict_22_row_input_and_positive_target_count": 521
+        },
+        ".OMXHPI": {
+          "missing_cells": 145,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 10,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1606,
+          "post70_strict_22_row_input_and_positive_target_count": 445
+        },
+        ".OMXSPI": {
+          "missing_cells": 142,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1712,
+          "post70_strict_22_row_input_and_positive_target_count": 492
+        },
+        ".OSEAX": {
+          "missing_cells": 163,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 5,
+          "longest_missing_row_run": 14,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1913,
+          "post70_strict_22_row_input_and_positive_target_count": 554
+        },
+        ".RUT": {
+          "missing_cells": 142,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 2,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 864,
+          "post70_strict_22_row_input_and_positive_target_count": 245
+        },
+        ".SMSI": {
+          "missing_cells": 89,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 4,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2201,
+          "post70_strict_22_row_input_and_positive_target_count": 604
+        },
+        ".SPX": {
+          "missing_cells": 142,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 2,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 891,
+          "post70_strict_22_row_input_and_positive_target_count": 251
+        },
+        ".SSEC": {
+          "missing_cells": 249,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 7,
+          "longest_missing_row_run": 7,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1250,
+          "post70_strict_22_row_input_and_positive_target_count": 342
+        },
+        ".SSMI": {
+          "missing_cells": 143,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 2,
+          "longest_missing_row_run": 4,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1750,
+          "post70_strict_22_row_input_and_positive_target_count": 509
+        },
+        ".STOXX50E": {
+          "missing_cells": 92,
+          "infinite_cells": 0,
+          "zero_cells": 1,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 1,
+          "longest_missing_row_run": 13,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2254,
+          "post70_strict_22_row_input_and_positive_target_count": 618
+        }
+      },
+      "strict_22_row_all_market_input_and_target_count": 0,
+      "post70_strict_22_row_all_market_input_and_target_count": 0,
+      "window_warning": "Union-calendar row diagnostic, not an approved forecasting clock; no filling or date correction"
+    },
+    "rsv_rescaled_train70.csv": {
+      "rows": 3395,
+      "markets": 29,
+      "market_order": [
+        ".AEX",
+        ".AORD",
+        ".BFX",
+        ".BSESN",
+        ".BVSP",
+        ".DJI",
+        ".FCHI",
+        ".FTMIB",
+        ".FTSE",
+        ".GDAXI",
+        ".GSPTSE",
+        ".HSI",
+        ".IBEX",
+        ".IXIC",
+        ".KS11",
+        ".KSE",
+        ".MXX",
+        ".N225",
+        ".NSEI",
+        ".OMXC20",
+        ".OMXHPI",
+        ".OMXSPI",
+        ".OSEAX",
+        ".RUT",
+        ".SMSI",
+        ".SPX",
+        ".SSEC",
+        ".SSMI",
+        ".STOXX50E"
+      ],
+      "numeric_cells": 98455,
+      "missing_cells": 4253,
+      "missing_fraction": 0.04319739982733228,
+      "infinite_cells": 0,
+      "zero_cells": 23,
+      "negative_cells": 0,
+      "complete_finite_rows": 2142,
+      "all_missing_rows": 0,
+      "duplicate_value_rows": 0,
+      "adjacent_exact_repeat_pairs": 175,
+      "utc_first": "2009-06-01T23:00:00+00:00",
+      "utc_last": "2022-05-17T23:00:00+00:00",
+      "utc_weekend_rows": 405,
+      "utc_hour_counts": {
+        "0": 1412,
+        "23": 1983
+      },
+      "london_first": "2009-06-02T00:00:00+01:00",
+      "london_last": "2022-05-18T00:00:00+01:00",
+      "london_all_midnight": true,
+      "london_weekend_rows": 14,
+      "london_weekend_observed_markets": [
+        {
+          "source_timestamp": "2009-10-16T23:00:00+00:00",
+          "london_date": "2009-10-17",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2010-02-06T00:00:00+00:00",
+          "london_date": "2010-02-06",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2012-01-07T00:00:00+00:00",
+          "london_date": "2012-01-07",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2012-03-03T00:00:00+00:00",
+          "london_date": "2012-03-03",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2012-04-27T23:00:00+00:00",
+          "london_date": "2012-04-28",
+          "markets": [
+            ".BSESN"
+          ]
+        },
+        {
+          "source_timestamp": "2012-09-07T23:00:00+00:00",
+          "london_date": "2012-09-08",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2013-05-10T23:00:00+00:00",
+          "london_date": "2013-05-11",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2013-11-03T00:00:00+00:00",
+          "london_date": "2013-11-03",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2014-03-22T00:00:00+00:00",
+          "london_date": "2014-03-22",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2015-02-28T00:00:00+00:00",
+          "london_date": "2015-02-28",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2016-10-29T23:00:00+00:00",
+          "london_date": "2016-10-30",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2019-10-26T23:00:00+00:00",
+          "london_date": "2019-10-27",
+          "markets": [
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2020-02-01T00:00:00+00:00",
+          "london_date": "2020-02-01",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2020-11-14T00:00:00+00:00",
+          "london_date": "2020-11-14",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        }
+      ],
+      "train70_last_utc": "2018-06-25T23:00:00+00:00",
+      "post70_first_utc": "2018-06-26T23:00:00+00:00",
+      "splits": {
+        "first70": {
+          "rows": 2376,
+          "missing_cells": 2848,
+          "zero_cells": 0,
+          "complete_finite_rows": 1543
+        },
+        "last30": {
+          "rows": 1019,
+          "missing_cells": 1405,
+          "zero_cells": 23,
+          "complete_finite_rows": 599
+        }
+      },
+      "per_market": {
+        ".AEX": {
+          "missing_cells": 79,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 10,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2332,
+          "post70_strict_22_row_input_and_positive_target_count": 701
+        },
+        ".AORD": {
+          "missing_cells": 117,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 4,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1792,
+          "post70_strict_22_row_input_and_positive_target_count": 563
+        },
+        ".BFX": {
+          "missing_cells": 79,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 9,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2295,
+          "post70_strict_22_row_input_and_positive_target_count": 676
+        },
+        ".BSESN": {
+          "missing_cells": 180,
+          "infinite_cells": 0,
+          "zero_cells": 9,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 6,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 947,
+          "post70_strict_22_row_input_and_positive_target_count": 225
+        },
+        ".BVSP": {
+          "missing_cells": 207,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 4,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 746,
+          "post70_strict_22_row_input_and_positive_target_count": 227
+        },
+        ".DJI": {
+          "missing_cells": 146,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 875,
+          "post70_strict_22_row_input_and_positive_target_count": 242
+        },
+        ".FCHI": {
+          "missing_cells": 76,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 6,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2322,
+          "post70_strict_22_row_input_and_positive_target_count": 703
+        },
+        ".FTMIB": {
+          "missing_cells": 110,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 4,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2048,
+          "post70_strict_22_row_input_and_positive_target_count": 597
+        },
+        ".FTSE": {
+          "missing_cells": 121,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 8,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1710,
+          "post70_strict_22_row_input_and_positive_target_count": 516
+        },
+        ".GDAXI": {
+          "missing_cells": 112,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 7,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1983,
+          "post70_strict_22_row_input_and_positive_target_count": 549
+        },
+        ".GSPTSE": {
+          "missing_cells": 152,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 764,
+          "post70_strict_22_row_input_and_positive_target_count": 189
+        },
+        ".HSI": {
+          "missing_cells": 210,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 4,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 960,
+          "post70_strict_22_row_input_and_positive_target_count": 286
+        },
+        ".IBEX": {
+          "missing_cells": 86,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 8,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2253,
+          "post70_strict_22_row_input_and_positive_target_count": 655
+        },
+        ".IXIC": {
+          "missing_cells": 139,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 8,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 902,
+          "post70_strict_22_row_input_and_positive_target_count": 268
+        },
+        ".KS11": {
+          "missing_cells": 197,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 7,
+          "longest_missing_row_run": 6,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1114,
+          "post70_strict_22_row_input_and_positive_target_count": 324
+        },
+        ".KSE": {
+          "missing_cells": 191,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 4,
+          "longest_missing_row_run": 6,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1173,
+          "post70_strict_22_row_input_and_positive_target_count": 327
+        },
+        ".MXX": {
+          "missing_cells": 143,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 9,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 3,
+          "strict_22_row_input_and_positive_target_count": 1321,
+          "post70_strict_22_row_input_and_positive_target_count": 362
+        },
+        ".N225": {
+          "missing_cells": 238,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 6,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 789,
+          "post70_strict_22_row_input_and_positive_target_count": 221
+        },
+        ".NSEI": {
+          "missing_cells": 181,
+          "infinite_cells": 0,
+          "zero_cells": 12,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 4,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 874,
+          "post70_strict_22_row_input_and_positive_target_count": 152
+        },
+        ".OMXC20": {
+          "missing_cells": 182,
+          "infinite_cells": 0,
+          "zero_cells": 1,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 4,
+          "longest_missing_row_run": 14,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1780,
+          "post70_strict_22_row_input_and_positive_target_count": 498
+        },
+        ".OMXHPI": {
+          "missing_cells": 145,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 9,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1606,
+          "post70_strict_22_row_input_and_positive_target_count": 445
+        },
+        ".OMXSPI": {
+          "missing_cells": 142,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 9,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1712,
+          "post70_strict_22_row_input_and_positive_target_count": 492
+        },
+        ".OSEAX": {
+          "missing_cells": 163,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 5,
+          "longest_missing_row_run": 14,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1913,
+          "post70_strict_22_row_input_and_positive_target_count": 554
+        },
+        ".RUT": {
+          "missing_cells": 142,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 5,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 864,
+          "post70_strict_22_row_input_and_positive_target_count": 245
+        },
+        ".SMSI": {
+          "missing_cells": 89,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 7,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2201,
+          "post70_strict_22_row_input_and_positive_target_count": 604
+        },
+        ".SPX": {
+          "missing_cells": 142,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 891,
+          "post70_strict_22_row_input_and_positive_target_count": 251
+        },
+        ".SSEC": {
+          "missing_cells": 249,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 9,
+          "longest_missing_row_run": 7,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1250,
+          "post70_strict_22_row_input_and_positive_target_count": 342
+        },
+        ".SSMI": {
+          "missing_cells": 143,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 11,
+          "longest_missing_row_run": 4,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1750,
+          "post70_strict_22_row_input_and_positive_target_count": 509
+        },
+        ".STOXX50E": {
+          "missing_cells": 92,
+          "infinite_cells": 0,
+          "zero_cells": 1,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 2,
+          "longest_missing_row_run": 13,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2254,
+          "post70_strict_22_row_input_and_positive_target_count": 618
+        }
+      },
+      "strict_22_row_all_market_input_and_target_count": 0,
+      "post70_strict_22_row_all_market_input_and_target_count": 0,
+      "window_warning": "Union-calendar row diagnostic, not an approved forecasting clock; no filling or date correction"
+    },
+    "rv5_rescaled_train70.csv": {
+      "rows": 3395,
+      "markets": 29,
+      "market_order": [
+        ".AEX",
+        ".AORD",
+        ".BFX",
+        ".BSESN",
+        ".BVSP",
+        ".DJI",
+        ".FCHI",
+        ".FTMIB",
+        ".FTSE",
+        ".GDAXI",
+        ".GSPTSE",
+        ".HSI",
+        ".IBEX",
+        ".IXIC",
+        ".KS11",
+        ".KSE",
+        ".MXX",
+        ".N225",
+        ".NSEI",
+        ".OMXC20",
+        ".OMXHPI",
+        ".OMXSPI",
+        ".OSEAX",
+        ".RUT",
+        ".SMSI",
+        ".SPX",
+        ".SSEC",
+        ".SSMI",
+        ".STOXX50E"
+      ],
+      "numeric_cells": 98455,
+      "missing_cells": 4253,
+      "missing_fraction": 0.04319739982733228,
+      "infinite_cells": 0,
+      "zero_cells": 0,
+      "negative_cells": 0,
+      "complete_finite_rows": 2142,
+      "all_missing_rows": 0,
+      "duplicate_value_rows": 0,
+      "adjacent_exact_repeat_pairs": 143,
+      "utc_first": "2009-06-01T23:00:00+00:00",
+      "utc_last": "2022-05-17T23:00:00+00:00",
+      "utc_weekend_rows": 405,
+      "utc_hour_counts": {
+        "0": 1412,
+        "23": 1983
+      },
+      "london_first": "2009-06-02T00:00:00+01:00",
+      "london_last": "2022-05-18T00:00:00+01:00",
+      "london_all_midnight": true,
+      "london_weekend_rows": 14,
+      "london_weekend_observed_markets": [
+        {
+          "source_timestamp": "2009-10-16T23:00:00+00:00",
+          "london_date": "2009-10-17",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2010-02-06T00:00:00+00:00",
+          "london_date": "2010-02-06",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2012-01-07T00:00:00+00:00",
+          "london_date": "2012-01-07",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2012-03-03T00:00:00+00:00",
+          "london_date": "2012-03-03",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2012-04-27T23:00:00+00:00",
+          "london_date": "2012-04-28",
+          "markets": [
+            ".BSESN"
+          ]
+        },
+        {
+          "source_timestamp": "2012-09-07T23:00:00+00:00",
+          "london_date": "2012-09-08",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2013-05-10T23:00:00+00:00",
+          "london_date": "2013-05-11",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2013-11-03T00:00:00+00:00",
+          "london_date": "2013-11-03",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2014-03-22T00:00:00+00:00",
+          "london_date": "2014-03-22",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2015-02-28T00:00:00+00:00",
+          "london_date": "2015-02-28",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2016-10-29T23:00:00+00:00",
+          "london_date": "2016-10-30",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2019-10-26T23:00:00+00:00",
+          "london_date": "2019-10-27",
+          "markets": [
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2020-02-01T00:00:00+00:00",
+          "london_date": "2020-02-01",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        },
+        {
+          "source_timestamp": "2020-11-14T00:00:00+00:00",
+          "london_date": "2020-11-14",
+          "markets": [
+            ".BSESN",
+            ".NSEI"
+          ]
+        }
+      ],
+      "train70_last_utc": "2018-06-25T23:00:00+00:00",
+      "post70_first_utc": "2018-06-26T23:00:00+00:00",
+      "splits": {
+        "first70": {
+          "rows": 2376,
+          "missing_cells": 2848,
+          "zero_cells": 0,
+          "complete_finite_rows": 1543
+        },
+        "last30": {
+          "rows": 1019,
+          "missing_cells": 1405,
+          "zero_cells": 0,
+          "complete_finite_rows": 599
+        }
+      },
+      "per_market": {
+        ".AEX": {
+          "missing_cells": 79,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 7,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2332,
+          "post70_strict_22_row_input_and_positive_target_count": 701
+        },
+        ".AORD": {
+          "missing_cells": 117,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 6,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1792,
+          "post70_strict_22_row_input_and_positive_target_count": 563
+        },
+        ".BFX": {
+          "missing_cells": 79,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 9,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2295,
+          "post70_strict_22_row_input_and_positive_target_count": 676
+        },
+        ".BSESN": {
+          "missing_cells": 180,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 981,
+          "post70_strict_22_row_input_and_positive_target_count": 259
+        },
+        ".BVSP": {
+          "missing_cells": 207,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 2,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 746,
+          "post70_strict_22_row_input_and_positive_target_count": 227
+        },
+        ".DJI": {
+          "missing_cells": 146,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 5,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 875,
+          "post70_strict_22_row_input_and_positive_target_count": 242
+        },
+        ".FCHI": {
+          "missing_cells": 76,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 9,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2322,
+          "post70_strict_22_row_input_and_positive_target_count": 703
+        },
+        ".FTMIB": {
+          "missing_cells": 110,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2048,
+          "post70_strict_22_row_input_and_positive_target_count": 597
+        },
+        ".FTSE": {
+          "missing_cells": 121,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 5,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1710,
+          "post70_strict_22_row_input_and_positive_target_count": 516
+        },
+        ".GDAXI": {
+          "missing_cells": 112,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 4,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1983,
+          "post70_strict_22_row_input_and_positive_target_count": 549
+        },
+        ".GSPTSE": {
+          "missing_cells": 152,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 764,
+          "post70_strict_22_row_input_and_positive_target_count": 189
+        },
+        ".HSI": {
+          "missing_cells": 210,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 4,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 960,
+          "post70_strict_22_row_input_and_positive_target_count": 286
+        },
+        ".IBEX": {
+          "missing_cells": 86,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2253,
+          "post70_strict_22_row_input_and_positive_target_count": 655
+        },
+        ".IXIC": {
+          "missing_cells": 139,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 6,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 3,
+          "strict_22_row_input_and_positive_target_count": 902,
+          "post70_strict_22_row_input_and_positive_target_count": 268
+        },
+        ".KS11": {
+          "missing_cells": 197,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 7,
+          "longest_missing_row_run": 6,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1114,
+          "post70_strict_22_row_input_and_positive_target_count": 324
+        },
+        ".KSE": {
+          "missing_cells": 191,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 7,
+          "longest_missing_row_run": 6,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1173,
+          "post70_strict_22_row_input_and_positive_target_count": 327
+        },
+        ".MXX": {
+          "missing_cells": 143,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 5,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1321,
+          "post70_strict_22_row_input_and_positive_target_count": 362
+        },
+        ".N225": {
+          "missing_cells": 238,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 5,
+          "longest_missing_row_run": 6,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 789,
+          "post70_strict_22_row_input_and_positive_target_count": 221
+        },
+        ".NSEI": {
+          "missing_cells": 181,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 5,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 981,
+          "post70_strict_22_row_input_and_positive_target_count": 259
+        },
+        ".OMXC20": {
+          "missing_cells": 182,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 6,
+          "longest_missing_row_run": 14,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1803,
+          "post70_strict_22_row_input_and_positive_target_count": 521
+        },
+        ".OMXHPI": {
+          "missing_cells": 145,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 5,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1606,
+          "post70_strict_22_row_input_and_positive_target_count": 445
+        },
+        ".OMXSPI": {
+          "missing_cells": 142,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 7,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1712,
+          "post70_strict_22_row_input_and_positive_target_count": 492
+        },
+        ".OSEAX": {
+          "missing_cells": 163,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 4,
+          "longest_missing_row_run": 14,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1913,
+          "post70_strict_22_row_input_and_positive_target_count": 554
+        },
+        ".RUT": {
+          "missing_cells": 142,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 5,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 864,
+          "post70_strict_22_row_input_and_positive_target_count": 245
+        },
+        ".SMSI": {
+          "missing_cells": 89,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 3,
+          "longest_missing_row_run": 3,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2201,
+          "post70_strict_22_row_input_and_positive_target_count": 604
+        },
+        ".SPX": {
+          "missing_cells": 142,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 4,
+          "longest_missing_row_run": 2,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 891,
+          "post70_strict_22_row_input_and_positive_target_count": 251
+        },
+        ".SSEC": {
+          "missing_cells": 249,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 2,
+          "longest_missing_row_run": 7,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1250,
+          "post70_strict_22_row_input_and_positive_target_count": 342
+        },
+        ".SSMI": {
+          "missing_cells": 143,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 7,
+          "longest_missing_row_run": 4,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 1750,
+          "post70_strict_22_row_input_and_positive_target_count": 509
+        },
+        ".STOXX50E": {
+          "missing_cells": 92,
+          "infinite_cells": 0,
+          "zero_cells": 0,
+          "negative_cells": 0,
+          "adjacent_exact_repeat_pairs": 2,
+          "longest_missing_row_run": 13,
+          "longest_equal_value_row_run": 2,
+          "strict_22_row_input_and_positive_target_count": 2277,
+          "post70_strict_22_row_input_and_positive_target_count": 641
+        }
+      },
+      "strict_22_row_all_market_input_and_target_count": 0,
+      "post70_strict_22_row_all_market_input_and_target_count": 0,
+      "window_warning": "Union-calendar row diagnostic, not an approved forecasting clock; no filling or date correction"
+    }
+  },
+  "cross_proxy_alignment": {
+    "bv_rescaled_train70.csv": {
+      "axes_equal_rv5": true,
+      "missing_mask_equal_rv5": true
+    },
+    "medrv_rescaled_train70.csv": {
+      "axes_equal_rv5": true,
+      "missing_mask_equal_rv5": true
+    },
+    "rk_parzen_rescaled_train70.csv": {
+      "axes_equal_rv5": true,
+      "missing_mask_equal_rv5": true
+    },
+    "rsv_rescaled_train70.csv": {
+      "axes_equal_rv5": true,
+      "missing_mask_equal_rv5": true
+    },
+    "rv5_rescaled_train70.csv": {
+      "axes_equal_rv5": true,
+      "missing_mask_equal_rv5": true
+    }
+  },
+  "pickle_static_inspection": {
+    "method": "pickletools.genops static opcode and literal inspection only",
+    "deserialized": false,
+    "opcode_counts": {
+      "PROTO": 1,
+      "FRAME": 7,
+      "SHORT_BINUNICODE": 97,
+      "MEMOIZE": 17797,
+      "STACK_GLOBAL": 14,
+      "EMPTY_TUPLE": 3,
+      "NEWOBJ": 3,
+      "EMPTY_DICT": 8,
+      "MARK": 32,
+      "BYTEARRAY8": 4,
+      "NEWFALSE": 8,
+      "NEWTRUE": 6,
+      "TUPLE3": 11,
+      "REDUCE": 5887,
+      "BININT1": 26,
+      "NONE": 20,
+      "BININT": 14,
+      "TUPLE": 14,
+      "BUILD": 10,
+      "TUPLE2": 5873,
+      "BINGET": 8355,
+      "TUPLE1": 10,
+      "EMPTY_LIST": 8,
+      "SHORT_BINBYTES": 5866,
+      "APPENDS": 12,
+      "SETITEMS": 6,
+      "BININT2": 2,
+      "LONG_BINGET": 3414,
+      "BINBYTES": 2,
+      "SETITEM": 1,
+      "STOP": 1
+    },
+    "short_string_literals": [
+      "pandas.core.frame",
+      "DataFrame",
+      "_mgr",
+      "pandas.core.internals.managers",
+      "BlockManager",
+      "pandas._libs.internals",
+      "_unpickle_block",
+      "numpy.core.numeric",
+      "_frombuffer",
+      "numpy",
+      "dtype",
+      "f8",
+      "<",
+      "C",
+      "i8",
+      "pandas.core.indexes.base",
+      "_new_Index",
+      "Index",
+      "data",
+      "numpy.core.multiarray",
+      "_reconstruct",
+      "ndarray",
+      "O8",
+      "|",
+      "bv",
+      "medrv",
+      "open_price",
+      "rk_parzen",
+      "rk_twoscale",
+      "rv10",
+      "bv_ss",
+      "rsv",
+      "nobs",
+      "rv5",
+      "rk_th2",
+      "open_to_close",
+      "rv5_ss",
+      "open_time",
+      "close_price",
+      "rv10_ss",
+      "rsv_ss",
+      "close_time",
+      "name",
+      "pandas.core.indexes.multi",
+      "MultiIndex",
+      "levels",
+      ".AEX",
+      ".AORD",
+      ".BFX",
+      ".BSESN",
+      ".BVLG",
+      ".BVSP",
+      ".DJI",
+      ".FCHI",
+      ".FTMIB",
+      ".FTSE",
+      ".GDAXI",
+      ".GSPTSE",
+      ".HSI",
+      ".IBEX",
+      ".IXIC",
+      ".KS11",
+      ".KSE",
+      ".MXX",
+      ".N225",
+      ".NSEI",
+      ".OMXC20",
+      ".OMXHPI",
+      ".OMXSPI",
+      ".OSEAX",
+      ".RUT",
+      ".SMSI",
+      ".SPX",
+      ".SSEC",
+      ".SSMI",
+      ".STI",
+      ".STOXX50E",
+      "Symbol",
+      "datetime",
+      "dateutil.tz.tz",
+      "tzutc",
+      "tzoffset",
+      "_name",
+      "_offset",
+      "timedelta",
+      "codes",
+      "i1",
+      "i2",
+      "sortorder",
+      "names",
+      "_typ",
+      "dataframe",
+      "_metadata",
+      "attrs",
+      "_flags",
+      "allows_duplicate_labels"
+    ],
+    "interpretation": "Labels suggest original measures, prices and times may be present; their values, axes and provenance have NOT been reconstructed or verified"
+  },
+  "models_fitted": 0,
+  "raw_data_modified": false,
+  "admission": {
+    "status": "pending_metadata_and_missing_data_protocol",
+    "required_evidence": [
+      "original source/version and research-use terms",
+      "timestamp meaning and availability/cross-market clock",
+      "holiday/missing/zero policy and reproducible preprocessing",
+      "scaling constants or verified original measures; train/validation cutoff policy"
+    ],
+    "warning": "Successful parsing is not dataset admission; absent license metadata is unresolved evidence, not a legal determination"
+  }
+}

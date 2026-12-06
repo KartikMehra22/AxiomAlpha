@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "audit_sha256": "9586571426f549aa46ad47d9c94a45dc9b47e773d4a4dfa291669a0c85336111",
+  "verifier_sha256": "0d24266de827f93b4c4afa1bffa7eee5fee40367981c54bb1fef117a4466e05f",
+  "source_revision": "25d2fc9c50c303372ccb5c35a1c48ad04b74a214",
+  "csvs_checked": [
+    "bv_rescaled_train70.csv",
+    "medrv_rescaled_train70.csv",
+    "rk_parzen_rescaled_train70.csv",
+    "rsv_rescaled_train70.csv",
+    "rv5_rescaled_train70.csv"
+  ],
+  "method": "Independent standard-library CSV, math and timezone recount",
+  "checks": "All source file hashes/sizes, auditor hash, dimensions/order, date bounds/order, missing/nonfinite/zero/negative counts, finite rows, timezone diagnostics, per-market missingness and strict window counts",
+  "not_verified": "Original provider, economic meaning, source permissions, event-time availability, or latent contents of pickle"
+}
