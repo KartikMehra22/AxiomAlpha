@@ -1,0 +1,47 @@
+{
+  "status": "exploratory_development_only",
+  "protocol": "INDUSTRY_PANEL_PROTOCOL_2026-12-06.md",
+  "protocol_sha256": "f2a49a660cff3d76530f704533aba96f13f784731b74ac1b04bd9bcd5f7721b6",
+  "code_sha256": {
+    "run_industry_panel.py": "5f8d94b21ad32ae279a09b860cde1df5344286bc690614ec30b29859cbd30923",
+    "industry_panel.py": "0e78263ac3922f06250f647ca33bfb99625dca80385c3437294616ed5a3dbc04",
+    "industry_data.py": "7d3a3eaf21317b8e4f10275990e62cd41c01b961a040d67ab630870452ec4ca5",
+    "market_target.py": "ade5f32dce284d3104ab38826b7c819215fb3628a7e1a67a57842cd53a117693"
+  },
+  "industry_sha256": "e9278f00793c8b6d59f2ef6fd813af97d02ec601bfe8a835b111c6b65c1b24c6",
+  "factor_sha256": "96c23b88e651cbfff3740a53f8225e59ee39893371e96385a1d8125ec2cd9c89",
+  "years": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+  ],
+  "neural_seeds": [
+    17,
+    31,
+    47,
+    73,
+    101
+  ],
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "1.26.4",
+    "torch": "2.15.0",
+    "sklearn": "1.6.1"
+  }
+}

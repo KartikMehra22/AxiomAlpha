@@ -1,0 +1,19 @@
+{
+  "status": "verified",
+  "folds": 19,
+  "forecast_variants_per_fold": 69,
+  "neural_fits": 1045,
+  "evaluation_dates": 4399,
+  "largest_absolute_metric_recomputation_error": 2.220446049250313e-16,
+  "checks": [
+    "protocol and code hashes",
+    "all prediction archive hashes",
+    "date and industry dimensions",
+    "matured partition labels",
+    "all forecast metrics and date losses",
+    "all seed ensembles",
+    "all validation checkpoints",
+    "primary bootstrap summary"
+  ],
+  "scope": "Artifact and implementation consistency; not independent scientific validation."
+}
