@@ -1,0 +1,22 @@
+{
+  "status": "synthetic_mechanism_diagnostics",
+  "protocol": "INDUSTRY_PANEL_PROTOCOL_2026-12-06.md",
+  "protocol_sha256": "f2a49a660cff3d76530f704533aba96f13f784731b74ac1b04bd9bcd5f7721b6",
+  "code_sha256": {
+    "synthetic_panel.py": "1046eb72031e5388484e3b307d8b32e08061fff2b146e03dbd2f837c2ffbdbf5",
+    "industry_panel.py": "0e78263ac3922f06250f647ca33bfb99625dca80385c3437294616ed5a3dbc04"
+  },
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "1.26.4",
+    "torch": "2.15.0"
+  },
+  "evaluation_generator_seeds": [
+    101,
+    211
+  ],
+  "neural_seeds": [
+    17,
+    31
+  ]
+}
