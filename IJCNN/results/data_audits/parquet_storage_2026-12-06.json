@@ -1,0 +1,1007 @@
+{
+  "purpose": "Local storage conversion only; dataset admission unchanged",
+  "files": [
+    {
+      "source_filename": "finsaber_prices_2000_2024_snapshot_2026-12-04.csv",
+      "source_sha256": "f67e3972dceefbbdf6c17b84b30957a7b83518401955fff8ae0bc4ae206fa83f",
+      "source_bytes": 265180873,
+      "parquet_filename": "finsaber_prices_2000_2024_snapshot_2026-12-04.parquet",
+      "parquet_sha256": "8cb6c843bfb77797c856e34259b3bc122d7e2713a12b06eadad8672738c11ee0",
+      "parquet_bytes": 106688417,
+      "reduction_fraction": 0.5976768015240677,
+      "rows": 4736109,
+      "row_groups": 64,
+      "columns": [
+        {
+          "name": "date",
+          "type": "string"
+        },
+        {
+          "name": "open",
+          "type": "double"
+        },
+        {
+          "name": "high",
+          "type": "double"
+        },
+        {
+          "name": "low",
+          "type": "double"
+        },
+        {
+          "name": "close",
+          "type": "double"
+        },
+        {
+          "name": "adjusted_close",
+          "type": "double"
+        },
+        {
+          "name": "volume",
+          "type": "int64"
+        },
+        {
+          "name": "symbol",
+          "type": "string"
+        }
+      ],
+      "null_counts": {
+        "date": 0,
+        "open": 0,
+        "high": 0,
+        "low": 0,
+        "close": 0,
+        "adjusted_close": 0,
+        "volume": 0,
+        "symbol": 0
+      },
+      "schema_profile": "finsaber",
+      "compression": "zstd",
+      "compression_level": 9,
+      "pyarrow_version": "25.0.1",
+      "converter_sha256": "416dc69f637c022ec1af09b37afab2e822d7cb7799a38df0686af1994f1059d4",
+      "csv_block_bytes": 4194304,
+      "verification": "all rows and columns equal after typed CSV parsing",
+      "source_preserved": true,
+      "date_policy": "original text preserved; no timezone conversion",
+      "numeric_null_tokens": [
+        "",
+        "NaN",
+        "nan",
+        "NA",
+        "N/A",
+        "NULL",
+        "null"
+      ],
+      "string_policy": "literal identifiers/dates including empty and NA strings preserved",
+      "limitation": "Storage cache only; no dataset admission or redistribution permission implied"
+    },
+    {
+      "source_filename": "bv_rescaled_train70.csv",
+      "source_sha256": "33e62aefdbf141dd52dfd832f812b6a1ab4e3e15aad0c420dbff573aad701643",
+      "source_bytes": 1877038,
+      "parquet_filename": "bv_rescaled_train70.parquet",
+      "parquet_sha256": "5f45a5265671dc0b44b7f679ea713b1884e0f9220268a7e43737d524808de852",
+      "parquet_bytes": 436539,
+      "reduction_fraction": 0.7674319859267633,
+      "rows": 3395,
+      "row_groups": 1,
+      "columns": [
+        {
+          "name": "date",
+          "type": "string"
+        },
+        {
+          "name": ".AEX",
+          "type": "double"
+        },
+        {
+          "name": ".AORD",
+          "type": "double"
+        },
+        {
+          "name": ".BFX",
+          "type": "double"
+        },
+        {
+          "name": ".BSESN",
+          "type": "double"
+        },
+        {
+          "name": ".BVSP",
+          "type": "double"
+        },
+        {
+          "name": ".DJI",
+          "type": "double"
+        },
+        {
+          "name": ".FCHI",
+          "type": "double"
+        },
+        {
+          "name": ".FTMIB",
+          "type": "double"
+        },
+        {
+          "name": ".FTSE",
+          "type": "double"
+        },
+        {
+          "name": ".GDAXI",
+          "type": "double"
+        },
+        {
+          "name": ".GSPTSE",
+          "type": "double"
+        },
+        {
+          "name": ".HSI",
+          "type": "double"
+        },
+        {
+          "name": ".IBEX",
+          "type": "double"
+        },
+        {
+          "name": ".IXIC",
+          "type": "double"
+        },
+        {
+          "name": ".KS11",
+          "type": "double"
+        },
+        {
+          "name": ".KSE",
+          "type": "double"
+        },
+        {
+          "name": ".MXX",
+          "type": "double"
+        },
+        {
+          "name": ".N225",
+          "type": "double"
+        },
+        {
+          "name": ".NSEI",
+          "type": "double"
+        },
+        {
+          "name": ".OMXC20",
+          "type": "double"
+        },
+        {
+          "name": ".OMXHPI",
+          "type": "double"
+        },
+        {
+          "name": ".OMXSPI",
+          "type": "double"
+        },
+        {
+          "name": ".OSEAX",
+          "type": "double"
+        },
+        {
+          "name": ".RUT",
+          "type": "double"
+        },
+        {
+          "name": ".SMSI",
+          "type": "double"
+        },
+        {
+          "name": ".SPX",
+          "type": "double"
+        },
+        {
+          "name": ".SSEC",
+          "type": "double"
+        },
+        {
+          "name": ".SSMI",
+          "type": "double"
+        },
+        {
+          "name": ".STOXX50E",
+          "type": "double"
+        }
+      ],
+      "null_counts": {
+        "date": 0,
+        ".AEX": 79,
+        ".AORD": 117,
+        ".BFX": 79,
+        ".BSESN": 180,
+        ".BVSP": 207,
+        ".DJI": 146,
+        ".FCHI": 76,
+        ".FTMIB": 110,
+        ".FTSE": 121,
+        ".GDAXI": 112,
+        ".GSPTSE": 152,
+        ".HSI": 210,
+        ".IBEX": 86,
+        ".IXIC": 139,
+        ".KS11": 197,
+        ".KSE": 191,
+        ".MXX": 143,
+        ".N225": 238,
+        ".NSEI": 181,
+        ".OMXC20": 182,
+        ".OMXHPI": 145,
+        ".OMXSPI": 142,
+        ".OSEAX": 163,
+        ".RUT": 142,
+        ".SMSI": 89,
+        ".SPX": 142,
+        ".SSEC": 249,
+        ".SSMI": 143,
+        ".STOXX50E": 92
+      },
+      "schema_profile": "international_volatility",
+      "compression": "zstd",
+      "compression_level": 9,
+      "pyarrow_version": "25.0.1",
+      "converter_sha256": "416dc69f637c022ec1af09b37afab2e822d7cb7799a38df0686af1994f1059d4",
+      "csv_block_bytes": 4194304,
+      "verification": "all rows and columns equal after typed CSV parsing",
+      "source_preserved": true,
+      "date_policy": "original text preserved; no timezone conversion",
+      "numeric_null_tokens": [
+        "",
+        "NaN",
+        "nan",
+        "NA",
+        "N/A",
+        "NULL",
+        "null"
+      ],
+      "string_policy": "literal identifiers/dates including empty and NA strings preserved",
+      "limitation": "Storage cache only; no dataset admission or redistribution permission implied"
+    },
+    {
+      "source_filename": "medrv_rescaled_train70.csv",
+      "source_sha256": "72cd98aee2852221dc93b3fba69822e83e700d5cc663637ecb5cdc82851384ed",
+      "source_bytes": 1877763,
+      "parquet_filename": "medrv_rescaled_train70.parquet",
+      "parquet_sha256": "b8c7e12c39ce284d87085696be62336a2b95cb0f1657805a024f86e8ce0c0002",
+      "parquet_bytes": 379016,
+      "reduction_fraction": 0.79815557128349,
+      "rows": 3395,
+      "row_groups": 1,
+      "columns": [
+        {
+          "name": "date",
+          "type": "string"
+        },
+        {
+          "name": ".AEX",
+          "type": "double"
+        },
+        {
+          "name": ".AORD",
+          "type": "double"
+        },
+        {
+          "name": ".BFX",
+          "type": "double"
+        },
+        {
+          "name": ".BSESN",
+          "type": "double"
+        },
+        {
+          "name": ".BVSP",
+          "type": "double"
+        },
+        {
+          "name": ".DJI",
+          "type": "double"
+        },
+        {
+          "name": ".FCHI",
+          "type": "double"
+        },
+        {
+          "name": ".FTMIB",
+          "type": "double"
+        },
+        {
+          "name": ".FTSE",
+          "type": "double"
+        },
+        {
+          "name": ".GDAXI",
+          "type": "double"
+        },
+        {
+          "name": ".GSPTSE",
+          "type": "double"
+        },
+        {
+          "name": ".HSI",
+          "type": "double"
+        },
+        {
+          "name": ".IBEX",
+          "type": "double"
+        },
+        {
+          "name": ".IXIC",
+          "type": "double"
+        },
+        {
+          "name": ".KS11",
+          "type": "double"
+        },
+        {
+          "name": ".KSE",
+          "type": "double"
+        },
+        {
+          "name": ".MXX",
+          "type": "double"
+        },
+        {
+          "name": ".N225",
+          "type": "double"
+        },
+        {
+          "name": ".NSEI",
+          "type": "double"
+        },
+        {
+          "name": ".OMXC20",
+          "type": "double"
+        },
+        {
+          "name": ".OMXHPI",
+          "type": "double"
+        },
+        {
+          "name": ".OMXSPI",
+          "type": "double"
+        },
+        {
+          "name": ".OSEAX",
+          "type": "double"
+        },
+        {
+          "name": ".RUT",
+          "type": "double"
+        },
+        {
+          "name": ".SMSI",
+          "type": "double"
+        },
+        {
+          "name": ".SPX",
+          "type": "double"
+        },
+        {
+          "name": ".SSEC",
+          "type": "double"
+        },
+        {
+          "name": ".SSMI",
+          "type": "double"
+        },
+        {
+          "name": ".STOXX50E",
+          "type": "double"
+        }
+      ],
+      "null_counts": {
+        "date": 0,
+        ".AEX": 79,
+        ".AORD": 117,
+        ".BFX": 79,
+        ".BSESN": 180,
+        ".BVSP": 207,
+        ".DJI": 146,
+        ".FCHI": 76,
+        ".FTMIB": 110,
+        ".FTSE": 121,
+        ".GDAXI": 112,
+        ".GSPTSE": 152,
+        ".HSI": 210,
+        ".IBEX": 86,
+        ".IXIC": 139,
+        ".KS11": 197,
+        ".KSE": 191,
+        ".MXX": 143,
+        ".N225": 238,
+        ".NSEI": 181,
+        ".OMXC20": 182,
+        ".OMXHPI": 145,
+        ".OMXSPI": 142,
+        ".OSEAX": 163,
+        ".RUT": 142,
+        ".SMSI": 89,
+        ".SPX": 142,
+        ".SSEC": 249,
+        ".SSMI": 143,
+        ".STOXX50E": 92
+      },
+      "schema_profile": "international_volatility",
+      "compression": "zstd",
+      "compression_level": 9,
+      "pyarrow_version": "25.0.1",
+      "converter_sha256": "416dc69f637c022ec1af09b37afab2e822d7cb7799a38df0686af1994f1059d4",
+      "csv_block_bytes": 4194304,
+      "verification": "all rows and columns equal after typed CSV parsing",
+      "source_preserved": true,
+      "date_policy": "original text preserved; no timezone conversion",
+      "numeric_null_tokens": [
+        "",
+        "NaN",
+        "nan",
+        "NA",
+        "N/A",
+        "NULL",
+        "null"
+      ],
+      "string_policy": "literal identifiers/dates including empty and NA strings preserved",
+      "limitation": "Storage cache only; no dataset admission or redistribution permission implied"
+    },
+    {
+      "source_filename": "rk_parzen_rescaled_train70.csv",
+      "source_sha256": "9fd180260f389f14bc5b50e1fb9fc50e11e3857c12386f83251c495b14a05e91",
+      "source_bytes": 1882150,
+      "parquet_filename": "rk_parzen_rescaled_train70.parquet",
+      "parquet_sha256": "2764cd0d124245a555292de6423eaaf7da6c0b6640c1ca7dd8288656b3851ce9",
+      "parquet_bytes": 487822,
+      "reduction_fraction": 0.7408166192917673,
+      "rows": 3395,
+      "row_groups": 1,
+      "columns": [
+        {
+          "name": "date",
+          "type": "string"
+        },
+        {
+          "name": ".AEX",
+          "type": "double"
+        },
+        {
+          "name": ".AORD",
+          "type": "double"
+        },
+        {
+          "name": ".BFX",
+          "type": "double"
+        },
+        {
+          "name": ".BSESN",
+          "type": "double"
+        },
+        {
+          "name": ".BVSP",
+          "type": "double"
+        },
+        {
+          "name": ".DJI",
+          "type": "double"
+        },
+        {
+          "name": ".FCHI",
+          "type": "double"
+        },
+        {
+          "name": ".FTMIB",
+          "type": "double"
+        },
+        {
+          "name": ".FTSE",
+          "type": "double"
+        },
+        {
+          "name": ".GDAXI",
+          "type": "double"
+        },
+        {
+          "name": ".GSPTSE",
+          "type": "double"
+        },
+        {
+          "name": ".HSI",
+          "type": "double"
+        },
+        {
+          "name": ".IBEX",
+          "type": "double"
+        },
+        {
+          "name": ".IXIC",
+          "type": "double"
+        },
+        {
+          "name": ".KS11",
+          "type": "double"
+        },
+        {
+          "name": ".KSE",
+          "type": "double"
+        },
+        {
+          "name": ".MXX",
+          "type": "double"
+        },
+        {
+          "name": ".N225",
+          "type": "double"
+        },
+        {
+          "name": ".NSEI",
+          "type": "double"
+        },
+        {
+          "name": ".OMXC20",
+          "type": "double"
+        },
+        {
+          "name": ".OMXHPI",
+          "type": "double"
+        },
+        {
+          "name": ".OMXSPI",
+          "type": "double"
+        },
+        {
+          "name": ".OSEAX",
+          "type": "double"
+        },
+        {
+          "name": ".RUT",
+          "type": "double"
+        },
+        {
+          "name": ".SMSI",
+          "type": "double"
+        },
+        {
+          "name": ".SPX",
+          "type": "double"
+        },
+        {
+          "name": ".SSEC",
+          "type": "double"
+        },
+        {
+          "name": ".SSMI",
+          "type": "double"
+        },
+        {
+          "name": ".STOXX50E",
+          "type": "double"
+        }
+      ],
+      "null_counts": {
+        "date": 0,
+        ".AEX": 79,
+        ".AORD": 117,
+        ".BFX": 79,
+        ".BSESN": 180,
+        ".BVSP": 207,
+        ".DJI": 146,
+        ".FCHI": 76,
+        ".FTMIB": 110,
+        ".FTSE": 121,
+        ".GDAXI": 112,
+        ".GSPTSE": 152,
+        ".HSI": 210,
+        ".IBEX": 86,
+        ".IXIC": 139,
+        ".KS11": 197,
+        ".KSE": 191,
+        ".MXX": 143,
+        ".N225": 238,
+        ".NSEI": 181,
+        ".OMXC20": 182,
+        ".OMXHPI": 145,
+        ".OMXSPI": 142,
+        ".OSEAX": 163,
+        ".RUT": 142,
+        ".SMSI": 89,
+        ".SPX": 142,
+        ".SSEC": 249,
+        ".SSMI": 143,
+        ".STOXX50E": 92
+      },
+      "schema_profile": "international_volatility",
+      "compression": "zstd",
+      "compression_level": 9,
+      "pyarrow_version": "25.0.1",
+      "converter_sha256": "416dc69f637c022ec1af09b37afab2e822d7cb7799a38df0686af1994f1059d4",
+      "csv_block_bytes": 4194304,
+      "verification": "all rows and columns equal after typed CSV parsing",
+      "source_preserved": true,
+      "date_policy": "original text preserved; no timezone conversion",
+      "numeric_null_tokens": [
+        "",
+        "NaN",
+        "nan",
+        "NA",
+        "N/A",
+        "NULL",
+        "null"
+      ],
+      "string_policy": "literal identifiers/dates including empty and NA strings preserved",
+      "limitation": "Storage cache only; no dataset admission or redistribution permission implied"
+    },
+    {
+      "source_filename": "rsv_rescaled_train70.csv",
+      "source_sha256": "04a2c0b6f46d16de5970af4dfa3bb1de380b66e544b2a240172596e3af81d01f",
+      "source_bytes": 1882421,
+      "parquet_filename": "rsv_rescaled_train70.parquet",
+      "parquet_sha256": "33610e94f6b6cfec58b101844e77520751653cb92c22a0e3acb1d8ef0d7214eb",
+      "parquet_bytes": 401503,
+      "reduction_fraction": 0.7867092430439312,
+      "rows": 3395,
+      "row_groups": 1,
+      "columns": [
+        {
+          "name": "date",
+          "type": "string"
+        },
+        {
+          "name": ".AEX",
+          "type": "double"
+        },
+        {
+          "name": ".AORD",
+          "type": "double"
+        },
+        {
+          "name": ".BFX",
+          "type": "double"
+        },
+        {
+          "name": ".BSESN",
+          "type": "double"
+        },
+        {
+          "name": ".BVSP",
+          "type": "double"
+        },
+        {
+          "name": ".DJI",
+          "type": "double"
+        },
+        {
+          "name": ".FCHI",
+          "type": "double"
+        },
+        {
+          "name": ".FTMIB",
+          "type": "double"
+        },
+        {
+          "name": ".FTSE",
+          "type": "double"
+        },
+        {
+          "name": ".GDAXI",
+          "type": "double"
+        },
+        {
+          "name": ".GSPTSE",
+          "type": "double"
+        },
+        {
+          "name": ".HSI",
+          "type": "double"
+        },
+        {
+          "name": ".IBEX",
+          "type": "double"
+        },
+        {
+          "name": ".IXIC",
+          "type": "double"
+        },
+        {
+          "name": ".KS11",
+          "type": "double"
+        },
+        {
+          "name": ".KSE",
+          "type": "double"
+        },
+        {
+          "name": ".MXX",
+          "type": "double"
+        },
+        {
+          "name": ".N225",
+          "type": "double"
+        },
+        {
+          "name": ".NSEI",
+          "type": "double"
+        },
+        {
+          "name": ".OMXC20",
+          "type": "double"
+        },
+        {
+          "name": ".OMXHPI",
+          "type": "double"
+        },
+        {
+          "name": ".OMXSPI",
+          "type": "double"
+        },
+        {
+          "name": ".OSEAX",
+          "type": "double"
+        },
+        {
+          "name": ".RUT",
+          "type": "double"
+        },
+        {
+          "name": ".SMSI",
+          "type": "double"
+        },
+        {
+          "name": ".SPX",
+          "type": "double"
+        },
+        {
+          "name": ".SSEC",
+          "type": "double"
+        },
+        {
+          "name": ".SSMI",
+          "type": "double"
+        },
+        {
+          "name": ".STOXX50E",
+          "type": "double"
+        }
+      ],
+      "null_counts": {
+        "date": 0,
+        ".AEX": 79,
+        ".AORD": 117,
+        ".BFX": 79,
+        ".BSESN": 180,
+        ".BVSP": 207,
+        ".DJI": 146,
+        ".FCHI": 76,
+        ".FTMIB": 110,
+        ".FTSE": 121,
+        ".GDAXI": 112,
+        ".GSPTSE": 152,
+        ".HSI": 210,
+        ".IBEX": 86,
+        ".IXIC": 139,
+        ".KS11": 197,
+        ".KSE": 191,
+        ".MXX": 143,
+        ".N225": 238,
+        ".NSEI": 181,
+        ".OMXC20": 182,
+        ".OMXHPI": 145,
+        ".OMXSPI": 142,
+        ".OSEAX": 163,
+        ".RUT": 142,
+        ".SMSI": 89,
+        ".SPX": 142,
+        ".SSEC": 249,
+        ".SSMI": 143,
+        ".STOXX50E": 92
+      },
+      "schema_profile": "international_volatility",
+      "compression": "zstd",
+      "compression_level": 9,
+      "pyarrow_version": "25.0.1",
+      "converter_sha256": "416dc69f637c022ec1af09b37afab2e822d7cb7799a38df0686af1994f1059d4",
+      "csv_block_bytes": 4194304,
+      "verification": "all rows and columns equal after typed CSV parsing",
+      "source_preserved": true,
+      "date_policy": "original text preserved; no timezone conversion",
+      "numeric_null_tokens": [
+        "",
+        "NaN",
+        "nan",
+        "NA",
+        "N/A",
+        "NULL",
+        "null"
+      ],
+      "string_policy": "literal identifiers/dates including empty and NA strings preserved",
+      "limitation": "Storage cache only; no dataset admission or redistribution permission implied"
+    },
+    {
+      "source_filename": "rv5_rescaled_train70.csv",
+      "source_sha256": "0086e519ea79d52e8aaa0b7f455907aaa041b12ec27b7f41021f5447b4e9fc2f",
+      "source_bytes": 1878682,
+      "parquet_filename": "rv5_rescaled_train70.parquet",
+      "parquet_sha256": "76a130ea5f8d2e61efab7fa3117456df840d2deaf16f186081f284bbb74a4de6",
+      "parquet_bytes": 464642,
+      "reduction_fraction": 0.7526766105173733,
+      "rows": 3395,
+      "row_groups": 1,
+      "columns": [
+        {
+          "name": "date",
+          "type": "string"
+        },
+        {
+          "name": ".AEX",
+          "type": "double"
+        },
+        {
+          "name": ".AORD",
+          "type": "double"
+        },
+        {
+          "name": ".BFX",
+          "type": "double"
+        },
+        {
+          "name": ".BSESN",
+          "type": "double"
+        },
+        {
+          "name": ".BVSP",
+          "type": "double"
+        },
+        {
+          "name": ".DJI",
+          "type": "double"
+        },
+        {
+          "name": ".FCHI",
+          "type": "double"
+        },
+        {
+          "name": ".FTMIB",
+          "type": "double"
+        },
+        {
+          "name": ".FTSE",
+          "type": "double"
+        },
+        {
+          "name": ".GDAXI",
+          "type": "double"
+        },
+        {
+          "name": ".GSPTSE",
+          "type": "double"
+        },
+        {
+          "name": ".HSI",
+          "type": "double"
+        },
+        {
+          "name": ".IBEX",
+          "type": "double"
+        },
+        {
+          "name": ".IXIC",
+          "type": "double"
+        },
+        {
+          "name": ".KS11",
+          "type": "double"
+        },
+        {
+          "name": ".KSE",
+          "type": "double"
+        },
+        {
+          "name": ".MXX",
+          "type": "double"
+        },
+        {
+          "name": ".N225",
+          "type": "double"
+        },
+        {
+          "name": ".NSEI",
+          "type": "double"
+        },
+        {
+          "name": ".OMXC20",
+          "type": "double"
+        },
+        {
+          "name": ".OMXHPI",
+          "type": "double"
+        },
+        {
+          "name": ".OMXSPI",
+          "type": "double"
+        },
+        {
+          "name": ".OSEAX",
+          "type": "double"
+        },
+        {
+          "name": ".RUT",
+          "type": "double"
+        },
+        {
+          "name": ".SMSI",
+          "type": "double"
+        },
+        {
+          "name": ".SPX",
+          "type": "double"
+        },
+        {
+          "name": ".SSEC",
+          "type": "double"
+        },
+        {
+          "name": ".SSMI",
+          "type": "double"
+        },
+        {
+          "name": ".STOXX50E",
+          "type": "double"
+        }
+      ],
+      "null_counts": {
+        "date": 0,
+        ".AEX": 79,
+        ".AORD": 117,
+        ".BFX": 79,
+        ".BSESN": 180,
+        ".BVSP": 207,
+        ".DJI": 146,
+        ".FCHI": 76,
+        ".FTMIB": 110,
+        ".FTSE": 121,
+        ".GDAXI": 112,
+        ".GSPTSE": 152,
+        ".HSI": 210,
+        ".IBEX": 86,
+        ".IXIC": 139,
+        ".KS11": 197,
+        ".KSE": 191,
+        ".MXX": 143,
+        ".N225": 238,
+        ".NSEI": 181,
+        ".OMXC20": 182,
+        ".OMXHPI": 145,
+        ".OMXSPI": 142,
+        ".OSEAX": 163,
+        ".RUT": 142,
+        ".SMSI": 89,
+        ".SPX": 142,
+        ".SSEC": 249,
+        ".SSMI": 143,
+        ".STOXX50E": 92
+      },
+      "schema_profile": "international_volatility",
+      "compression": "zstd",
+      "compression_level": 9,
+      "pyarrow_version": "25.0.1",
+      "converter_sha256": "416dc69f637c022ec1af09b37afab2e822d7cb7799a38df0686af1994f1059d4",
+      "csv_block_bytes": 4194304,
+      "verification": "all rows and columns equal after typed CSV parsing",
+      "source_preserved": true,
+      "date_policy": "original text preserved; no timezone conversion",
+      "numeric_null_tokens": [
+        "",
+        "NaN",
+        "nan",
+        "NA",
+        "N/A",
+        "NULL",
+        "null"
+      ],
+      "string_policy": "literal identifiers/dates including empty and NA strings preserved",
+      "limitation": "Storage cache only; no dataset admission or redistribution permission implied"
+    }
+  ],
+  "total_source_bytes": 274578927,
+  "total_parquet_bytes": 108857939
+}
