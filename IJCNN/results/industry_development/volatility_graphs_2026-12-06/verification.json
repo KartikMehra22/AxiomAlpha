@@ -1,0 +1,17 @@
+{
+  "status": "verified",
+  "mode": "real",
+  "settings_or_folds": 19,
+  "neural_fits": 855,
+  "maximum_absolute_metric_error": 1.6653345369377348e-16,
+  "checks": [
+    "protocol and source hashes",
+    "all forecast archive hashes",
+    "all forecast metrics and date losses",
+    "all neural ensembles",
+    "checkpoint selection",
+    "matured labels",
+    "complete matrix"
+  ],
+  "scope": "Numerical and artifact consistency, not independent scientific confirmation."
+}

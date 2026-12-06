@@ -1,0 +1,29 @@
+{
+  "status": "post_hoc_development",
+  "mode": "synthetic",
+  "protocol": "VOLATILITY_GRAPH_FOLLOWUP_PROTOCOL_2026-12-06.md",
+  "protocol_sha256": "2996c91c764c9ecd7e6f5e5f5b8ffc6fd59f1cd1d13be1fea062122f03f079c4",
+  "source_sha256": {
+    "run_volatility_followup.py": "a180f09b472013725888ed426f76f970f314dee9534a00a1a4c3c39adffaf95f",
+    "volatility_graphs.py": "3dcdd129e965bfa8ff33d6bfb70bd3a0bf3e6fc4ca8646cfe0bd7de042e1f1c9",
+    "panel_training_audit.py": "5fa2eca421b97635bba540c0ddaad404a9813cc80b90d639771af5e9dd6ad3da",
+    "industry_panel.py": "0e78263ac3922f06250f647ca33bfb99625dca80385c3437294616ed5a3dbc04",
+    "synthetic_panel.py": "1046eb72031e5388484e3b307d8b32e08061fff2b146e03dbd2f837c2ffbdbf5",
+    "industry_data.py": "7d3a3eaf21317b8e4f10275990e62cd41c01b961a040d67ab630870452ec4ca5",
+    "market_target.py": "ade5f32dce284d3104ab38826b7c819215fb3628a7e1a67a57842cd53a117693"
+  },
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "torch": "2.15.0"
+  },
+  "generator_seeds": [
+    307,
+    401
+  ],
+  "seeds": [
+    17,
+    31
+  ]
+}
