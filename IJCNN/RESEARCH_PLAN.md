@@ -1,6 +1,7 @@
 # AxiomAlpha: IJCNN 2027 Research Plan
 
 **Status:** Working research plan; no proposed research result has been established. Resume instructions and current state: `../PROJECT_HANDOFF.md`.
+**Update, 6 December 2026:** This document retains the earlier stock-level proposal. For the current zero-budget industry direction, evaluation recommendations and corrected current registration figures, read [the research direction review](protocol/ZERO_BUDGET_RESEARCH_DIRECTION_2026-12-06.md). Earlier milestone dates below are historical planning notes, not a current work schedule.
 **Prepared:** 21 November 2026; conference details rechecked 25 November 2026. Recheck before submission because rules may change.
 **Target:** International Joint Conference on Neural Networks (IJCNN) 2027, regular paper.  
 **Intended author:** Kartik Mehra, sole author. Confirm affiliation, contact information and ORCID before submission.  
