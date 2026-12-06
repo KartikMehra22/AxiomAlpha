@@ -1,0 +1,13 @@
+# Next research steps after the audit and storage checkpoint
+
+The current evidence does not establish a graph forecasting advantage or paper readiness. The industry experiments are development results; the international panel is a candidate awaiting admission. Keep the product and paper separate and maintain the zero-budget constraint.
+
+1. **Reconstruct the international source data safely.** The bundled pickle has literal labels for original measures, prices and opening/closing times. Extract inert numeric buffers and metadata without executing arbitrary pickle constructors, or obtain a plain-text author export. Reconcile original values with every processed CSV and document the source version and applicable research-use basis. No author contact has been sent or authorized.
+2. **Resolve market calendars and availability.** Verify session dates and timestamp semantics, preserve valid special sessions, distinguish closed markets from genuine missing observations, and define the information available at each forecast cutoff. The observed London-midnight pattern is a diagnostic, not an approved correction.
+3. **Build and test the missing-data adapter.** Retain missing-target masks, prohibit invented targets and future-based filling, and give graph and non-graph models identical information. The current all-market complete-window policy yields no usable 22-row examples. Record sample attrition by market and split before comparing forecasts.
+4. **Freeze the external evaluation design.** Recompute scaling within fitting periods or prove complete-pipeline scale invariance. Prespecify the target, splits, model settings, controls, seed aggregation and dependent-error uncertainty. RV5 is the primary candidate; the other proxies are robustness checks on the same market history. Explain overlap with US industry data and disclose the quality audit.
+5. **Run the fixed comparison and reassess the contribution.** Compare standard volatility baselines, matched no-graph and graph neural models, and structural controls. Report unfavorable results. Decide whether there is a defensible methodological or diagnostic contribution before adding a reliability gate or drafting a positive performance claim.
+
+Use local, manifest-verified Parquet working copies for large tables. This storage improvement does not resolve dataset admission. Preserve existing source snapshots and compressed prediction archives because earlier experiments reference their exact hashes.
+
+References: [international audit](INTERNATIONAL_VOLATILITY_AUDIT_2026-12-06.md), [industry follow-up results](VOLATILITY_GRAPH_FOLLOWUP_RESULTS_2026-12-06.md), [storage guide](../data/README.md).
